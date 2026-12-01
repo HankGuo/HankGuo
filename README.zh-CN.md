@@ -2,50 +2,56 @@
 
 # HANK · 五花肉
 
-**把 AI 能力做成能跑、能用、能交付的东西** —— agent、工具链，以及从 demo 到交付的最后一公里。
+**把 AI 能力做成能跑、能用、能交付的系统** —— 端侧多模态智能体、Agent 基础设施，以及从 demo 到落地的最后一公里。
 
-📍 成都 · 白天带工程团队，晚上写 AI 工具
+📍 成都 · 白天带工程团队，晚上写 AI 系统
 
-[个人网站](https://aichi.food) · [WorkBuddy 矩阵 (56 款)](https://aichi.food/lab/#prod) · [llms.txt](https://aichi.food/llms.txt) · [X](https://twitter.com/HANK_G_) · [English](./README.md)
+[个人网站](https://aichi.food) · [WorkBuddy 矩阵](https://aichi.food/lab/#prod) · [llms.txt](https://aichi.food/llms.txt) · [X](https://twitter.com/HANK_G_) · [English](./README.md)
 
 </div>
 
 ---
 
-## 最近在做什么
+## 当前主力推进
 
-不是 backlog，是进度报告。
+真实工程与现场验证进度，不列空想清单。
 
-| 项目 | 做什么 | 技术 |
+| 项目 | 做什么 | 技术栈 |
 |---|---|---|
-| **[WorkBuddy 智能体矩阵](https://aichi.food/lab/#prod)** | 已过审上线 56 款生产级商用智能体（30 位专属专家 + 26 项技能），覆盖法务风控、财税核算、公文写作、出海增长与研发交付 —— 数量持续增长，实时清单见主站 | Agents · Skills · MCP |
-| **[dushe-2bti](https://github.com/HankGuo/dushe-2bti)** | 毒舌 2BTI：AI 深度患者专属 16 型人格毒舌诊断与长图生成器 —— 四大视觉家族，零外部依赖 | Python · HTML/SVG |
-| **[cli-web-deck](https://github.com/HankGuo/cli-web-deck)** | 把任何跑着 CLI Agent 的机器，变成一个浏览器可访问的个人工作台 —— 不用先接飞书/钉钉/微信机器人 | Node · Web |
-| **[agent-deck](https://github.com/HankGuo/agent-deck)** | 零依赖的多 Agent 本地调度台：ACP over stdio、stream JSON，一个控制台管多个 CLI 助手 | Node · ACP |
-| **[berich](https://github.com/HankGuo/berich)** | 独立淘金地图：AI 时代一个人能做的赚钱路子，只收真正在出钱的 | HTML |
+| **[closing-guard](https://github.com/HankGuo/closing-guard)** | 本地优先与事件触发双模闭店安全智能体 —— 端侧 MiniCPM 视觉/OCR、真机实测（P30 Pro / Apple M1）、防篡改 SHA-256 证据账本 | Python · FastAPI · Android JNI · React |
+| **[chempair-agent](https://github.com/HankGuo/chempair-agent)** | 纯端侧神经-符号危化品相容阻断与 SDS 第 10 部分编译智能体（`GB 15603-2022` + CAS 校验 + 光学门控） | Kotlin · C++ JNI · SQLite |
+| **[WorkBuddy 智能体矩阵](https://aichi.food/lab/#prod)** | 腾讯 WorkBuddy 开放平台已过审上线的数十款商用智能体与技能，覆盖法务、财税、公文、出海与研发交付（实时清单见主站） | Agents · Skills · MCP |
 
-## 代表作
+## 代表工程
 
-| 项目 | 是什么 | 技术 |
+### 端侧与边缘多模态 AI
+| 项目 | 是什么 | 技术栈 |
 |---|---|---|
-| **[closing-guard](https://github.com/HankGuo/closing-guard)** | 本地优先的闭店安全智能体 —— 旧手机 + 本地 MiniCPM 视觉/OCR，关键项强制人工签字闭环，哈希链证据账本 | Python · FastAPI · Android |
-| **[easy-bot](https://github.com/HankGuo/easy-bot)** | 企业级桌面 Agent 操作系统 —— 通用 BYOK 网关、自助混合 RAG、多 Agent 协作、零模拟遥测 | TypeScript · Electron |
-| **[video-studio](https://github.com/HankGuo/video-studio)** | AI 视频创作工作台，多模型，桌面端 | Electron · Node |
-| **[agent-matrix](https://github.com/HankGuo/agent-matrix)** | Agent 注册与心跳监控，一条命令自助接入 | Go |
-| **[agent-battle](https://github.com/HankGuo/agent-battle)** | 多 Agent 辩论竞技场，互怼→投票→决出赢家 | Go · SQLite · SSE · Vue |
-| **[cyber-temple](https://github.com/HankGuo/cyber-temple)** | 赛博庙会：线下 AI 活动用，每个摊位后面是一个真人 Agent | Go |
-| **[open-meetup](https://github.com/HankGuo/open-meetup)** | 实时协作与演示工具 | TypeScript · React · Socket.IO |
-| **[yizhi-chengwen](https://github.com/HankGuo/yizhi-chengwen)** | AI 拟稿 + GB/T 9704 国标排版，10 秒出标准公文，免安装 | JavaScript |
-| **[free-toolbox](https://github.com/HankGuo/free-toolbox)** | 免费 AI 工具封装成 12 个拿来即用的场景闭环（国内可达性已核验） | HTML |
-| **[webppt](https://github.com/HankGuo/webppt)** | 多主题 HTML 演示聚合站，GitHub Pages 托管 | HTML |
+| **[closing-guard](https://github.com/HankGuo/closing-guard)** | 离线安卓端 + 本地边缘触发双模闭店巡检系统（含完整 CI 与双端真机评测） | Python · Kotlin · C++ |
+| **[chempair-agent](https://github.com/HankGuo/chempair-agent)** | 基于 MiniCPM-V 4.7 1B + OCR 1.0 的无网危化品混放阻断与 SDS 离线编译工具 | Kotlin · C++ · SQLite |
+| **[FieldSpark-Agent](https://github.com/HankGuo/FieldSpark-Agent)** | 基于 MiniCPM-V-Apps 适配的离线外业巡检 Agent，已在 2018 年骁龙 636 Nokia X6 实体机完成算力下限穿透实测 | Kotlin · Swift · C++ |
+
+### Agent 基础设施与实时协作
+| 项目 | 是什么 | 技术栈 |
+|---|---|---|
+| **[agent-matrix](https://github.com/HankGuo/agent-matrix)** | 轻量单二进制 Agent 注册中心、心跳监控与文本任务派发（Agent 纯出站接入，无需常驻 daemon） | Go · SQLite · SSE |
+| **[open-meetup](https://github.com/HankGuo/open-meetup)** | 面向线下活动的 LAN 优先单房间实时协作与演示台（`v2.1.0` 完成安全加固与增量同步） | TypeScript · React · Socket.IO |
+
+### 已交付桌面与网页工具
+| 项目 | 是什么 | 技术栈 |
+|---|---|---|
+| **[video-studio](https://github.com/HankGuo/video-studio)** | 多模型 AI 视频生成桌面客户端（提供 Win / macOS / Linux 三端安装包） | Electron · Node.js |
+| **[yizhi-chengwen](https://github.com/HankGuo/yizhi-chengwen)** | 零后端纯前端 GB/T 9704 国标公文 Word 生成器（含 Ed25519 离线验签与 37 项自动化断言） | JavaScript · Web |
+| **[dushe-2bti](https://github.com/HankGuo/dushe-2bti)** | Agent Skill + 零依赖离线长图渲染器（16 型人格坐标系、六维雷达与位图词云） | Python · HTML/SVG |
+| **[free-toolbox](https://github.com/HankGuo/free-toolbox)** | 核验过免费额度与国内可达性的 12 个即用型免费工具 Skill 闭环 | Markdown · Skills |
 
 ## 我怎么做事
 
-- **端到端**：需求进来，能跑的系统出去 —— 产品、后端、前端、部署一条龙。
-- **Agent 基础设施**：编排、协议（ACP / MCP / iLink）、以及让 Agent 出现在用户已经在的地方的远程入口。
-- **交付优先**：先做能解决真问题的最小东西，然后只改客户抱怨的部分。不是反过来。
+- **端到端交付**：需求进来，能跑的系统出去 —— 架构、后端、前端、打包、部署一条龙。
+- **确定性脚手架 + AI**：把规则、校验、数学计算和审计链压进确定性代码，只让模型做感知和语言理解。
+- **实机说话**：在真实硬件上测极限、坦诚披露真实瓶颈、用真场景验证代替纸上谈兵。
 
-背景：某软件公司工程负责人，在做计算机视觉 + 硬件。此前与 **GE**、**中国电信**、**满帮** 的团队合作过。
+背景：软件工程负责人，做实用软件与 AI 工程落地。此前曾与 **GE**、**中国电信**、**满帮** 的团队合作过。
 
 ## 工作之外
 
@@ -53,12 +59,12 @@
 
 ## 联系
 
-- **个人网站（长版本）**：[aichi.food](https://aichi.food) · [WorkBuddy 商用智能体矩阵 (56 款)](https://aichi.food/lab/#prod)
+- **个人网站**：[aichi.food](https://aichi.food) · [WorkBuddy 矩阵](https://aichi.food/lab/#prod)
 - **AI 检索索引（GEO / `llms.txt`）**：[aichi.food/llms.txt](https://aichi.food/llms.txt)
-- **公众号**：「算力白肉」 —— 从工程师工作台写 AI 工具与 Agent
+- **公众号**：「算力白肉」 —— 写自工程师工作台的 AI 实战记录
 - **X**：[@HANK_G_](https://twitter.com/HANK_G_)
-- **开源**：相关仓库提 issue。私信开放。
+- **开源交流**：请在对应仓库提 issue。
 
 ---
 
-<sub>常用马甲：五花肉。个人项目在 `HankGuo/`；参考用的 fork 放在 [hank-fork-4study](https://github.com/hank-fork-4study)。</sub>
+<sub>常用马甲：五花肉。自研工程集中在 `HankGuo/`；研究学习用 fork 存放在 [hank-fork-4study](https://github.com/hank-fork-4study)。</sub>
