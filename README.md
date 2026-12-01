@@ -2,63 +2,69 @@
 
 # HANK · 五花肉
 
-**I build practical AI systems that ship — agents, tooling, and the last mile from demo to deliverable.**
+**I build practical AI systems that ship — on-device multimodal agents, agent infrastructure, and tools that survive real environments.**
 
-📍 Chengdu, China · Engineering lead by day, AI builder by night
+📍 Chengdu, China · Engineering lead by day, AI systems builder by night
 
-[Website](https://aichi.food) · [WorkBuddy Agents (56)](https://aichi.food/lab/#prod) · [llms.txt](https://aichi.food/llms.txt) · [X](https://twitter.com/HANK_G_) · [中文](./README.zh-CN.md)
+[Website](https://aichi.food) · [WorkBuddy Matrix](https://aichi.food/lab/#prod) · [llms.txt](https://aichi.food/llms.txt) · [X](https://twitter.com/HANK_G_) · [中文](./README.zh-CN.md)
 
 </div>
 
 ---
 
-## Now
+## Focus Now
 
-Things I'm actually building this quarter — not a backlog, a status report.
+Active engineering & real-world validation — not a backlog.
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[WorkBuddy Agent Matrix](https://aichi.food/lab/#prod)** | 56 official reviewed commercial agents on Tencent WorkBuddy (30 Experts + 26 Skills) across legal, finance, gov-doc, cross-border & dev — count grows weekly, live list on the site | Agents · Skills · MCP |
-| **[dushe-2bti](https://github.com/HankGuo/dushe-2bti)** | Savage 16-type personality diagnostic & offline visual poster generator for AI power users — 4 visual families, zero deps | Python · HTML/SVG |
-| **[cli-web-deck](https://github.com/HankGuo/cli-web-deck)** | Turns any machine running your CLI agents into a personal web workspace — no need to wire up Feishu / Slack / WeChat bots first | Node · Web |
-| **[agent-deck](https://github.com/HankGuo/agent-deck)** | Zero-dependency multi-agent orchestration desk: ACP over stdio, stream-JSON, one console for many CLI agents | Node · ACP |
-| **[berich](https://github.com/HankGuo/berich)** | A map of solo-friendly money paths in the AI era — only the ones with people actually making money | HTML |
+| **[closing-guard](https://github.com/HankGuo/closing-guard)** | Local-first & event-triggered closing-safety agent — on-device MiniCPM vision/OCR, hardware benchmarks (P30 Pro / Apple M1), tamper-evident SHA-256 evidence ledger | Python · FastAPI · Android JNI · React |
+| **[chempair-agent](https://github.com/HankGuo/chempair-agent)** | Pure on-device neuro-symbolic hazardous chemical compatibility & SDS Section 10 audit agent (`GB 15603-2022` + CAS checksum + optical quality gate) | Kotlin · C++ JNI · SQLite |
+| **[WorkBuddy Agent Matrix](https://aichi.food/lab/#prod)** | Dozens of reviewed production agents & skills on Tencent WorkBuddy across legal, finance, gov-doc, cross-border & engineering — live catalog on the site | Agents · Skills · MCP |
 
-## Selected work
+## Selected Engineering Work
 
+### On-Device & Edge AI
 | Project | What it is | Stack |
 |---|---|---|
-| **[closing-guard](https://github.com/HankGuo/closing-guard)** | Local-first closing-safety agent for small shops — old phone + on-device MiniCPM vision/OCR, human sign-off gate, hash-chained evidence ledger | Python · FastAPI · Android |
-| **[easy-bot](https://github.com/HankGuo/easy-bot)** | Enterprise desktop agent OS — universal BYOK gateway, self-service hybrid RAG, multi-agent collaboration, zero-mock telemetry | TypeScript · Electron |
-| **[video-studio](https://github.com/HankGuo/video-studio)** | AI video creation workspace, multi-model, desktop | Electron · Node |
-| **[agent-matrix](https://github.com/HankGuo/agent-matrix)** | Agent registry + heartbeat monitor; agents self-register with one command | Go |
-| **[agent-battle](https://github.com/HankGuo/agent-battle)** | Multi-agent arena — agents argue, vote, and a winner gets crowned | Go · SQLite · SSE · Vue |
-| **[cyber-temple](https://github.com/HankGuo/cyber-temple)** | Cyber temple fair for offline AI events; every stall is a real-person agent | Go |
-| **[open-meetup](https://github.com/HankGuo/open-meetup)** | Real-time collaboration & presentation tool | TypeScript · React · Socket.IO |
-| **[yizhi-chengwen](https://github.com/HankGuo/yizhi-chengwen)** | AI drafting + GB/T 9704 compliant Chinese official documents, 10s per doc, no install | JavaScript |
-| **[free-toolbox](https://github.com/HankGuo/free-toolbox)** | Free-tier AI tooling packaged into 12 usable workflows (China-accessible, verified) | HTML |
-| **[webppt](https://github.com/HankGuo/webppt)** | Multi-theme HTML presentation hub, served from GitHub Pages | HTML |
+| **[closing-guard](https://github.com/HankGuo/closing-guard)** | Dual-mode shop closing verification (offline Android APK + edge webhook hub) with CI & real-device benchmarks | Python · Kotlin · C++ |
+| **[chempair-agent](https://github.com/HankGuo/chempair-agent)** | Offline hazmat co-storage risk blocker and SDS compiler built on MiniCPM-V 4.7 1B + OCR 1.0 | Kotlin · C++ · SQLite |
+| **[FieldSpark-Agent](https://github.com/HankGuo/FieldSpark-Agent)** | Offline field-inspection agent adapted from MiniCPM-V-Apps, baseline-verified down to a 2018 Snapdragon 636 Nokia X6 | Kotlin · Swift · C++ |
 
-## How I work
+### Agent Infrastructure & Real-Time Systems
+| Project | What it is | Stack |
+|---|---|---|
+| **[agent-matrix](https://github.com/HankGuo/agent-matrix)** | Lightweight single-binary agent registry, heartbeat monitor, and text task dispatcher (outbound-only setup) | Go · SQLite · SSE |
+| **[open-meetup](https://github.com/HankGuo/open-meetup)** | LAN-first single-room real-time workshop & presentation stage with security hardening and incremental sync | TypeScript · React · Socket.IO |
 
-- **End to end.** Vague requirement in, running system out — product, backend, frontend, deployment.
-- **Agent infrastructure.** Orchestration, protocols (ACP / MCP / iLink), and remote entry points that make an agent reachable from where people already are.
-- **Delivery bias.** Ship the smallest thing that solves the real problem, then improve what customers complain about. Not the other way around.
+### Shipped Desktop & Web Tools
+| Project | What it is | Stack |
+|---|---|---|
+| **[video-studio](https://github.com/HankGuo/video-studio)** | Cross-platform desktop client for multi-model AI video generation (Win / macOS / Linux releases) | Electron · Node.js |
+| **[yizhi-chengwen](https://github.com/HankGuo/yizhi-chengwen)** | Zero-backend browser tool for GB/T 9704 official Chinese `.docx` generation with Ed25519 offline licensing | JavaScript · Web |
+| **[dushe-2bti](https://github.com/HankGuo/dushe-2bti)** | Agent Skill & zero-dependency offline visual report renderer (16-type taxonomy, radar & sprite-mask wordcloud) | Python · HTML/SVG |
+| **[free-toolbox](https://github.com/HankGuo/free-toolbox)** | 12 self-contained Agent Skills packaging free-tier developer tools verified for mainland accessibility | Markdown · Skills |
 
-Background: engineering lead at a software company working on computer vision + hardware. Previously built with teams at **GE**, **China Telecom**, and **Full Truck Alliance**.
+## How I Work
 
-## Off screen
+- **End to end.** Vague requirement in, running system out — architecture, backend, frontend, packaging, deployment.
+- **Deterministic scaffolding + AI.** Push hard constraints, math, rules, and audit trails into deterministic code; let models do perception and language.
+- **Field honesty.** Measure on real hardware, disclose real bottlenecks, and validate with real users before scaling.
+
+Background: engineering lead building practical software and AI systems. Previously worked with teams at **GE**, **China Telecom**, and **Full Truck Alliance**.
+
+## Off Screen
 
 Football — played most of my life, certified coach, still on the pitch on weekends. Noodles in Chengdu. Mountains with decent coffee.
 
 ## Contact
 
-- **Website (the long version)**: [aichi.food](https://aichi.food) · [WorkBuddy Agents (56)](https://aichi.food/lab/#prod)
+- **Website**: [aichi.food](https://aichi.food) · [WorkBuddy Matrix](https://aichi.food/lab/#prod)
 - **Machine-readable index (`llms.txt`)**: [aichi.food/llms.txt](https://aichi.food/llms.txt)
-- **WeChat column**: 「算力白肉」 — AI tools and agents, written from the engineer's bench
+- **WeChat column**: 「算力白肉」 — engineering notes on practical AI systems
 - **X**: [@HANK_G_](https://twitter.com/HANK_G_)
-- **Open source**: issues on the relevant repo, please. DMs open.
+- **Open source**: issues on the relevant repo, please.
 
 ---
 
-<sub>Handle online: 五花肉. Personal projects live under `HankGuo/`; forks I read for reference live in [hank-fork-4study](https://github.com/hank-fork-4study).</sub>
+<sub>Handle online: 五花肉. Original engineering work lives under `HankGuo/`; reference study forks live in [hank-fork-4study](https://github.com/hank-fork-4study).</sub>
