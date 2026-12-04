@@ -23,11 +23,11 @@
 
 ---
 
-## 代表工程 —— 11 个开源仓库
+## 代表工程 —— 6 个开源仓库
 
-下面每一个都交付了真正能跑的东西 —— 应用、APK、命令行工具、Skill，还是可直接部署的网页工具 ——
+下面每一个都交付了真正能跑的东西 —— 应用、APK、命令行工具或可直接部署的网页工具 ——
 文档也写到陌生人能接手的程度。有真机实测数据的，数字都公开。
-**不是玩具 Demo，不是没写完的脚手架。**
+**每个仓库都有 CI、测试和治理文件。不是玩具 Demo，不是没写完的脚手架。**
 
 ### 🔋 端侧与边缘多模态 AI
 
@@ -56,21 +56,7 @@
 
 `Kotlin` · `C++ JNI` · `SQLite` · `Apache-2.0`
 
----
-
-<a href="https://github.com/HankGuo/FieldSpark-Agent">
-  <img src="https://raw.githubusercontent.com/HankGuo/FieldSpark-Agent/main/docs/assets/screen_workbench.png" width="400" alt="FieldSpark Agent 野外巡检工作台"/>
-</a>
-
-**[FieldSpark-Agent](https://github.com/HankGuo/FieldSpark-Agent)** —— *离线多模态外业巡检 Agent*
-
-在 **2018 年款 Nokia X6（骁龙 636 / 6GB / 无 dotprod / 无 fp16 / 无 NPU）** 上真机全链路跑通，**零 Mock**。
-连八年前的旧手机都能零崩溃完成端侧多模态巡检与防幻觉拒答，更强的闲置设备只会更快更稳。
-内置三大行业知识包，直接提供可安装 APK。
-
-`Kotlin` · `Swift` · `llama.cpp-omni` · `MiniCPM-V` · `MIT`
-
-### 🛠 Agent 基础设施与实时协作
+### 🛠 Agent 基础设施
 
 <a href="https://github.com/HankGuo/agent-matrix">
   <img src="https://raw.githubusercontent.com/HankGuo/agent-matrix/main/docs/topology.svg" width="400" alt="Agent Matrix 拓扑"/>
@@ -82,15 +68,6 @@
 WebUI 一键生成接入指令、实时看在线状态、下发文本任务。单 Go 二进制、SQLite、Docker、CI 齐备。
 
 `Go 1.26+` · `SQLite` · `Vanilla WebUI` · `MIT`
-
----
-
-> ### 🛠 [open-meetup](https://github.com/HankGuo/open-meetup) —— *LAN 优先的线下活动实时工作台*
->
-> 把「主持人讲 + 参与者看」升级成「主持人编排 + 参与者实时提交 + 全员同屏展示」——
-> 走局域网，所以场地断网也能继续用。发布活动 → 扫码签到 → 实时提交 → 同屏同步。
->
-> `TypeScript` · `React` · `Socket.IO` · `Node.js` · `MIT`
 
 ### 🖥 已交付桌面与网页工具
 
@@ -122,63 +99,33 @@ Windows 安装向导 / macOS zip（Intel + ARM）/ Linux AppImage 三端齐发�
 
 ---
 
-> ### 🖥 [colab-avatar-studio](https://github.com/HankGuo/colab-avatar-studio) —— *开源 AI 数字人，零本地显卡*
+> ### 🛠 [open-meetup](https://github.com/HankGuo/open-meetup) —— *LAN 优先的线下活动实时工作台*
 >
-> HeyGen / D-ID 的可商用开源替代：闲置的 Google Colab L4 & A100 算力跑 **Wan2.2 + CosyVoice 3 +
-> MuseTalk 1.5**，组成「声音克隆 → 动态底片 → 唇形同步 → 自动字幕」全自动流水线。
-> 模型全 Apache-2.0 / MIT，一个跨 Agent Skill，装进 Claude Code / Codex / Cursor 即可用。
+> 把「主持人讲 + 参与者看」升级成「主持人编排 + 参与者实时提交 + 全员同屏展示」——
+> 走局域网，所以场地断网也能继续用。发布活动 → 扫码签到 → 实时提交 → 同屏同步。
 >
-> `Python 3.9+` · `Wan2.2` · `CosyVoice 3` · `MuseTalk 1.5` · `MIT`
-
----
-
-<a href="https://github.com/HankGuo/dushe-2bti">
-  <img src="https://raw.githubusercontent.com/HankGuo/dushe-2bti/main/docs/images/demo_henren.png" width="400" alt="毒舌2BTI 人格诊断长图"/>
-</a>
-
-**[dushe-2bti](https://github.com/HankGuo/dushe-2bti)** —— *16 型人格诊断与长图生成器*
-
-自创 16 型人格坐标系（不是换色版 MBTI），离线渲染成可直接发朋友圈的长图 ——
-词云、六维雷达、象限定位、五刀毒舌，以及每条结论的真实判定依据。
-命令行或跨 Agent Skill 两种入口。
-
-`Python` · `SVG` · `Agent Skill` · `MIT`
-
----
-
-> ### 🖥 [free-toolbox](https://github.com/HankGuo/free-toolbox) —— *12 个核验过的免费工具 Skill 闭环*
->
-> 把 `free-for-dev` 的 1300+ 条目筛成 12 个互相独立、拿来即用的 Skill。
-> 免费额度、注册要求、国内网络可达性于 2026-09-13 逐个核验，其中两个闭环做了真机全链路实测。
->
-> `Skills` · `Markdown` · `MIT`
-
----
-
-<a href="https://github.com/HankGuo/workbuddy-exam-practice">
-  <img src="https://raw.githubusercontent.com/HankGuo/workbuddy-exam-practice/main/wechat-assets/banner.png" width="400" alt="WorkBuddy 讲师认证题库自测"/>
-</a>
-
-**[workbuddy-exam-practice](https://github.com/HankGuo/workbuddy-exam-practice)** —— *离线认证题库自测应用*
-
-133 道题打包进单个自包含 `index.html` —— 无后端、无依赖、无网络请求，微信内置浏览器直接打开。
-五大模式：背题、真实答题（计时判分 + 连对统计）、错题本、概念白话、备考要点。
-
-`Vanilla JS` · `单文件应用` · `MIT`
+> `TypeScript` · `React` · `Socket.IO` · `Node.js` · `MIT`
 
 ---
 
 ## 更多仓库
 
-| 项目 | 是什么 | 技术栈 |
-|---|---|---|
-| **[berich](https://github.com/HankGuo/berich)** | 独立淘金地图 —— AI 时代真在出钱的路子，只收信号不收鸡汤 | 静态站 |
-| **[ai-weapon](https://github.com/HankGuo/ai-weapon)** | AGI 实战兵器谱 —— 模型选型、工具避坑、行业断言的可翻页卡片站 | 静态站 |
-| **[idea-to-github-pages](https://github.com/HankGuo/idea-to-github-pages)** | Agent Skill 流水线：一句话需求 → 网页 → GitHub Pages 线上链接 | Skill · Python |
-| **[workbuddy-finance-webppt](https://github.com/HankGuo/workbuddy-finance-webppt)** | WorkBuddy 财务工作坊课件 WebPPT 翻页版（整本打包进一个 HTML） | HTML |
-| **[agent-battle](https://github.com/HankGuo/agent-battle)** | 多 Agent 辩论竞技场，SSE 实时投票决出赢家（已归档） | Go · SQLite · Vue |
+公开仓库全集，含早期版本与内容站：
 
-上面每个代表作都配了精选 `llms.txt` 与长尾 `topics`，**能被搜到，也能被 AI 检索到** —— 而不只是靠链接传播。
+| 项目 | 是什么 |
+|---|---|
+| **[colab-avatar-studio](https://github.com/HankGuo/colab-avatar-studio)** | 开源 AI 数字人，零本地显卡 —— Wan2.2 + CosyVoice 3 + MuseTalk 1.5 跑在 Colab 算力上，模型可商用 |
+| **[FieldSpark-Agent](https://github.com/HankGuo/FieldSpark-Agent)** | 离线多模态外业巡检 Agent，在 2018 年款 Nokia X6 上真机无 Mock 跑通 |
+| **[dushe-2bti](https://github.com/HankGuo/dushe-2bti)** | 16 型人格诊断与长图生成器 |
+| **[free-toolbox](https://github.com/HankGuo/free-toolbox)** | 12 个核验过免费额度的免费工具 Skill 闭环 |
+| **[workbuddy-exam-practice](https://github.com/HankGuo/workbuddy-exam-practice)** | 单文件自包含的离线认证题库自测应用 |
+| **[idea-to-github-pages](https://github.com/HankGuo/idea-to-github-pages)** | Agent Skill 流水线：一句话需求 → 网页 → GitHub Pages 线上链接 |
+| **[berich](https://github.com/HankGuo/berich)** | 独立淘金地图 —— AI 时代真在出钱的路子，只收信号不收鸡汤 |
+| **[ai-weapon](https://github.com/HankGuo/ai-weapon)** | AGI 实战兵器谱 —— 模型选型、工具避坑、行业断言的可翻页卡片站 |
+| **[workbuddy-finance-webppt](https://github.com/HankGuo/workbuddy-finance-webppt)** | WorkBuddy 财务工作坊课件 WebPPT 翻页版（整本打包进一个 HTML） |
+| **[agent-battle](https://github.com/HankGuo/agent-battle)** | 多 Agent 辩论竞技场，SSE 实时投票决出赢家（已归档） |
+
+每个仓库都配了长尾 `topics` 与精选 `llms.txt`，**能被搜到，也能被 AI 检索到** —— 而不只是靠链接传播。
 
 ---
 

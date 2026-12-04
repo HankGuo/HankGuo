@@ -23,11 +23,11 @@
 
 ---
 
-## Flagship Work — 11 Repositories
+## Flagship Work — 6 Repositories
 
-Every project below ships something you can actually run — an app, an APK, a CLI, a Skill, or a deployable web
-tool — and is documented well enough that a stranger can pick it up. Where real-hardware measurements exist, the
-numbers are published. No toy demos, no abandoned scaffolds.
+Every project below ships something you can actually run — an app, an APK, a CLI or a deployable web tool —
+and is documented well enough that a stranger can pick it up. Where real-hardware measurements exist, the numbers
+are published. Each one has CI, tests and governance files.
 
 ### 🔋 On-Device & Edge AI
 
@@ -58,21 +58,7 @@ Optical sharpness gating + CAS checksum means unverified input triggers a re-cap
 
 `Kotlin` · `C++ JNI` · `SQLite` · `Apache-2.0`
 
----
-
-<a href="https://github.com/HankGuo/FieldSpark-Agent">
-  <img src="https://raw.githubusercontent.com/HankGuo/FieldSpark-Agent/main/docs/assets/screen_workbench.png" width="400" alt="FieldSpark Agent field survey workbench"/>
-</a>
-
-**[FieldSpark-Agent](https://github.com/HankGuo/FieldSpark-Agent)** — *Offline multimodal field-survey agent*
-
-Verified end-to-end on a **2018 Nokia X6 (SD636, 6GB, no dotprod / fp16 / NPU)** with no mocks. If a phone that
-old runs on-device multimodal inspection with anti-hallucination refusal, any stronger used device runs it
-faster. Ships three industry knowledge packs and an installable APK.
-
-`Kotlin` · `Swift` · `llama.cpp-omni` · `MiniCPM-V` · `MIT`
-
-### 🛠 Agent Infrastructure & Real-Time Systems
+### 🛠 Agent Infrastructure
 
 <a href="https://github.com/HankGuo/agent-matrix">
   <img src="https://raw.githubusercontent.com/HankGuo/agent-matrix/main/docs/topology.svg" width="400" alt="Agent Matrix topology"/>
@@ -85,16 +71,6 @@ heartbeats. The WebUI generates the exact setup command, tracks live online stat
 Single Go binary, SQLite, Docker, CI.
 
 `Go 1.26+` · `SQLite` · `Vanilla WebUI` · `MIT`
-
----
-
-> ### 🛠 [open-meetup](https://github.com/HankGuo/open-meetup) — *LAN-first real-time event workspace*
->
-> Turns "host speaks, audience watches" into "host orchestrates, participants submit live, everyone sees the
-> same screen" — over a local network, so it keeps working when the venue wifi does not.
-> Publish → QR check-in → live submissions → shared-screen sync.
->
-> `TypeScript` · `React` · `Socket.IO` · `Node.js` · `MIT`
 
 ### 🖥 Shipped Desktop & Web Tools
 
@@ -127,66 +103,35 @@ document.
 
 ---
 
-> ### 🖥 [colab-avatar-studio](https://github.com/HankGuo/colab-avatar-studio) — *Open-source AI digital human, zero local GPU*
+> ### 🛠 [open-meetup](https://github.com/HankGuo/open-meetup) — *LAN-first real-time event workspace*
 >
-> A commercial-clean HeyGen / D-ID alternative: idle Google Colab L4 & A100 capacity runs **Wan2.2 + CosyVoice 3 +
-> MuseTalk 1.5** as a full voice-cloning → animated base plate → lip-sync → auto-subtitle pipeline.
-> All models Apache-2.0 / MIT. One cross-agent Skill, installable into Claude Code, Codex, Cursor and more.
+> Turns "host speaks, audience watches" into "host orchestrates, participants submit live, everyone sees the
+> same screen" — over a local network, so it keeps working when the venue wifi does not.
+> Publish → QR check-in → live submissions → shared-screen sync.
 >
-> `Python 3.9+` · `Wan2.2` · `CosyVoice 3` · `MuseTalk 1.5` · `MIT`
-
----
-
-<a href="https://github.com/HankGuo/dushe-2bti">
-  <img src="https://raw.githubusercontent.com/HankGuo/dushe-2bti/main/docs/images/demo_henren.png" width="400" alt="毒舌2BTI personality report"/>
-</a>
-
-**[dushe-2bti](https://github.com/HankGuo/dushe-2bti)** — *16-type personality diagnosis & visual report generator*
-
-A self-designed 16-type coordinate system (not a recolored MBTI template) rendered offline as a shareable long
-image — word cloud, six-axis radar, quadrant position, five savage verdicts and the reasoning behind each one.
-Runs as a CLI or as a cross-agent Skill.
-
-`Python` · `SVG` · `Agent Skill` · `MIT`
-
----
-
-> ### 🖥 [free-toolbox](https://github.com/HankGuo/free-toolbox) — *12 verified free-tier Agent Skills*
->
-> The 1300+ entries of `free-for-dev` distilled into 12 independent, actually-usable Skills. Every tool's free
-> tier, signup requirement and mainland-China reachability was verified one by one on 2026-09-13, and two loops
-> were run end-to-end on real machines.
->
-> `Skills` · `Markdown` · `MIT`
-
----
-
-<a href="https://github.com/HankGuo/workbuddy-exam-practice">
-  <img src="https://raw.githubusercontent.com/HankGuo/workbuddy-exam-practice/main/wechat-assets/banner.png" width="400" alt="WorkBuddy exam practice"/>
-</a>
-
-**[workbuddy-exam-practice](https://github.com/HankGuo/workbuddy-exam-practice)** — *Offline certification quiz app*
-
-133 questions in one self-contained `index.html` — no backend, no dependency, no network request, so it opens
-straight in the WeChat in-app browser. Five modes including a timed real-exam simulation, a persistent
-wrong-answer book and plain-language concept explanations.
-
-`Vanilla JS` · `Single-File App` · `MIT`
+> `TypeScript` · `React` · `Socket.IO` · `Node.js` · `MIT`
 
 ---
 
 ## More Repositories
 
-| Project | What it is | Stack |
-|---|---|---|
-| **[berich](https://github.com/HankGuo/berich)** | Curated money-making map for solo builders in the AI era — only paths that actually pay out | Static Site |
-| **[ai-weapon](https://github.com/HankGuo/ai-weapon)** | Flipbook card site of real AGI-era engineering decisions — model choices, tooling pitfalls | Static Site |
-| **[idea-to-github-pages](https://github.com/HankGuo/idea-to-github-pages)** | Agent Skill pipeline: natural language → website → deployed GitHub Pages URL | Skill · Python |
-| **[workbuddy-finance-webppt](https://github.com/HankGuo/workbuddy-finance-webppt)** | Single-file browser slide deck for the WorkBuddy finance workshop | HTML |
-| **[agent-battle](https://github.com/HankGuo/agent-battle)** | Multi-agent LLM debate arena with live SSE voting (archived) | Go · SQLite · Vue |
+The full set of public repositories, including earlier releases and content sites:
 
-Each flagship repository above carries a curated `llms.txt` and a long-tail `topics` set, so it is reachable by
-search and by AI retrieval — not just by link.
+| Project | What it is |
+|---|---|
+| **[colab-avatar-studio](https://github.com/HankGuo/colab-avatar-studio)** | Open-source AI digital human, zero local GPU — Wan2.2 + CosyVoice 3 + MuseTalk 1.5 on Colab GPUs, commercially clean |
+| **[FieldSpark-Agent](https://github.com/HankGuo/FieldSpark-Agent)** | Offline multimodal field-survey agent, verified on a 2018 Nokia X6 with no mocks |
+| **[dushe-2bti](https://github.com/HankGuo/dushe-2bti)** | 16-type personality diagnosis and visual long-image generator |
+| **[free-toolbox](https://github.com/HankGuo/free-toolbox)** | 12 verified free-tier Agent Skills packaging free developer tools |
+| **[workbuddy-exam-practice](https://github.com/HankGuo/workbuddy-exam-practice)** | Offline certification quiz app in a single self-contained HTML file |
+| **[idea-to-github-pages](https://github.com/HankGuo/idea-to-github-pages)** | Agent Skill pipeline: natural language → website → deployed GitHub Pages URL |
+| **[berich](https://github.com/HankGuo/berich)** | Curated money-making map for solo builders in the AI era |
+| **[ai-weapon](https://github.com/HankGuo/ai-weapon)** | Flipbook card site of real AGI-era engineering decisions |
+| **[workbuddy-finance-webppt](https://github.com/HankGuo/workbuddy-finance-webppt)** | Single-file browser slide deck for the WorkBuddy finance workshop |
+| **[agent-battle](https://github.com/HankGuo/agent-battle)** | Multi-agent LLM debate arena with live SSE voting (archived) |
+
+Every repository carries a long-tail `topics` set and a curated `llms.txt`, so it is reachable by search and by
+AI retrieval — not just by link.
 
 ---
 
