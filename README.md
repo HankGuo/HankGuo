@@ -122,7 +122,7 @@ typesetting engine writes 红头 / 发文字号 / 二号小标宋 / 三号仿宋
 numbers per **`GB/T 9704-2012`**, then a 10-rule compliance self-check runs. Pure frontend, BYOK, ~¥0.01 a
 document.
 
-`JavaScript` · `docx` · `Web` · `Commercial (ARR)`
+`JavaScript` · `docx` · `Web` · `Proprietary (buy-out licence)`
 
 ---
 
@@ -184,8 +184,8 @@ wrong-answer book and plain-language concept explanations.
 | **[workbuddy-finance-webppt](https://github.com/HankGuo/workbuddy-finance-webppt)** | Single-file browser slide deck for the WorkBuddy finance workshop | HTML |
 | **[agent-battle](https://github.com/HankGuo/agent-battle)** | Multi-agent LLM debate arena with live SSE voting (archived) | Go · SQLite · Vue |
 
-Every repository carries a curated `llms.txt` and a long-tail `topics` set, so it is reachable by search and by
-AI retrieval — not just by link.
+Each flagship repository above carries a curated `llms.txt` and a long-tail `topics` set, so it is reachable by
+search and by AI retrieval — not just by link.
 
 ---
 

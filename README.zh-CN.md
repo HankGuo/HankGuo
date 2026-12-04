@@ -117,7 +117,7 @@ Windows 安装向导 / macOS zip（Intel + ARM）/ Linux AppImage 三端齐发�
 红头 / 发文字号 / 二号小标宋标题 / 三号仿宋正文 / 29 磅固定行距 / 版记三线 / 单双页码外侧，
 再用 10 条规则自动质检。纯前端免安装，BYOK 自带接口，一篇成本约一分钱。
 
-`JavaScript` · `docx` · `Web` · `商业买断`
+`JavaScript` · `docx` · `Web` · `买断制商业授权`
 
 ---
 
@@ -177,7 +177,7 @@ Windows 安装向导 / macOS zip（Intel + ARM）/ Linux AppImage 三端齐发�
 | **[workbuddy-finance-webppt](https://github.com/HankGuo/workbuddy-finance-webppt)** | WorkBuddy 财务工作坊课件 WebPPT 翻页版（整本打包进一个 HTML） | HTML |
 | **[agent-battle](https://github.com/HankGuo/agent-battle)** | 多 Agent 辩论竞技场，SSE 实时投票决出赢家（已归档） | Go · SQLite · Vue |
 
-每个仓库都配了精选 `llms.txt` 与长尾 `topics`，**能被搜到，也能被 AI 检索到** —— 而不只是靠链接传播。
+上面每个代表作都配了精选 `llms.txt` 与长尾 `topics`，**能被搜到，也能被 AI 检索到** —— 而不只是靠链接传播。
 
 ---
 
