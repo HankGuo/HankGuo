@@ -25,8 +25,9 @@
 
 ## Flagship Work — 11 Repositories
 
-Every project below is measured on real hardware, shipped with a runnable artifact, and documented well enough
-that a stranger can pick it up. No toy demos, no abandoned scaffolds.
+Every project below ships something you can actually run — an app, an APK, a CLI, a Skill, or a deployable web
+tool — and is documented well enough that a stranger can pick it up. Where real-hardware measurements exist, the
+numbers are published. No toy demos, no abandoned scaffolds.
 
 ### 🔋 On-Device & Edge AI
 
