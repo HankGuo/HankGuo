@@ -125,7 +125,8 @@ Windows 安装向导 / macOS zip（Intel + ARM）/ Linux AppImage 三端齐发�
 | **[workbuddy-finance-webppt](https://github.com/HankGuo/workbuddy-finance-webppt)** | WorkBuddy 财务工作坊课件 WebPPT 翻页版（整本打包进一个 HTML） |
 | **[agent-battle](https://github.com/HankGuo/agent-battle)** | 多 Agent 辩论竞技场，SSE 实时投票决出赢家（已归档） |
 
-每个仓库都配了长尾 `topics` 与精选 `llms.txt`，**能被搜到，也能被 AI 检索到** —— 而不只是靠链接传播。
+每个仓库都配了长尾 `topics`，上面 6 个代表作另配精选 `llms.txt` 供 AI 检索 ——
+**能被搜到，也能被机器读到** —— 而不只是靠链接传播。
 
 ---
 

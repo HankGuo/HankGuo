@@ -130,8 +130,8 @@ The full set of public repositories, including earlier releases and content site
 | **[workbuddy-finance-webppt](https://github.com/HankGuo/workbuddy-finance-webppt)** | Single-file browser slide deck for the WorkBuddy finance workshop |
 | **[agent-battle](https://github.com/HankGuo/agent-battle)** | Multi-agent LLM debate arena with live SSE voting (archived) |
 
-Every repository carries a long-tail `topics` set and a curated `llms.txt`, so it is reachable by search and by
-AI retrieval — not just by link.
+Every repository carries a long-tail `topics` set, and the six flagship projects above also ship a curated
+`llms.txt` for AI retrieval — so they are reachable by search and by machine readers, not just by link.
 
 ---
 
