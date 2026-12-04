@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  profile:
+    # The profile README is the first thing a visitor sees. This job keeps a
+    # broken image or a dead relative link from landing there unnoticed.
+    name: Profile README check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate both README versions
+        run: node scripts/check-profile.mjs
+
+      - name: Check the remote images resolve
+        # The card screenshots live in other repositories, so they can break
+        # independently of this one. Confirm they are still reachable.
+        run: |
+          set -e
+          failed=0
+          for url in $(grep -oE 'src="https://raw\.githubusercontent\.com[^"]+"' README.md | sed 's/src="//;s/"//' | sort -u); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "$url")
+            if [ "$code" != "200" ]; then
+              echo "::error::$code $url"
+              failed=1
+            else
+              echo "ok $url"
+            fi
+          done
+          exit $failed
