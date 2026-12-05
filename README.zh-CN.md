@@ -148,11 +148,7 @@ Windows 安装向导 / macOS zip（Intel + ARM）/ Linux AppImage 三端齐发�
 <details>
 <summary><sub>微信公众号 · 扫码关注「算力白肉」</sub></summary>
 
-<p align="center">
-  <img src="./assets/wechat_qr.jpg" alt="公众号「算力白肉」二维码" width="180"/>
-  <br/><br/>
-  <sub>真实产研实录 · 不写 AI 味文章 —— 这些仓库背后的取舍、踩坑与实测数据</sub>
-</p>
+<img src="./assets/wechat_qr.jpg" alt="公众号「算力白肉」二维码" width="120"/>
 
 </details>
 
