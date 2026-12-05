@@ -26,6 +26,19 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const FILES = ['README.md', 'README.zh-CN.md'];
 
+// The repositories the README presents as flagship work. The README claims
+// that each of them has CI, tests and governance files — this list is what
+// scripts/check-flagship.mjs verifies against the live repositories, so a
+// claim can never quietly drift away from reality.
+const FLAGSHIP = [
+  'closing-guard',
+  'chempair-agent',
+  'FieldSpark-Agent',
+  'agent-matrix',
+  'video-studio',
+  'open-meetup',
+];
+
 const problems = [];
 
 for (const file of FILES) {

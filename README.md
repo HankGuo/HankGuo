@@ -58,6 +58,21 @@ Optical sharpness gating + CAS checksum means unverified input triggers a re-cap
 
 `Kotlin` · `C++ JNI` · `SQLite` · `Apache-2.0`
 
+---
+
+<a href="https://github.com/HankGuo/FieldSpark-Agent">
+  <img src="https://raw.githubusercontent.com/HankGuo/FieldSpark-Agent/main/docs/assets/hero_field_survey.jpg" width="400" alt="FieldSpark Agent field survey"/>
+</a>
+
+**[FieldSpark-Agent](https://github.com/HankGuo/FieldSpark-Agent)** — *Offline multimodal field-survey agent*
+
+A surveyor points a phone at a plant or a rock; the agent identifies it against a signed,
+offline knowledge pack and returns the distinguishing rules — no cloud, no mock.
+**Verified unmocked on a 2018 Nokia X6 (SD636) and a Huawei P30 Pro**, with the latency
+and recall benchmark published rather than asserted.
+
+`Swift` · `Kotlin` · `Python` · `SQLite` · `llama.cpp-omni` · `MIT`
+
 ### 🛠 Agent Infrastructure
 
 <a href="https://github.com/HankGuo/agent-matrix">
@@ -88,21 +103,6 @@ Windows installer, macOS zip (Intel + ARM), Linux AppImage.
 
 ---
 
-<a href="https://github.com/HankGuo/yizhi-chengwen">
-  <img src="https://raw.githubusercontent.com/HankGuo/yizhi-chengwen/main/docs/screenshots/03-成文预览.png" width="400" alt="一纸成文 document preview"/>
-</a>
-
-**[yizhi-chengwen](https://github.com/HankGuo/yizhi-chengwen)** — *GB/T 9704 official document generator*
-
-Ten seconds from a plain request to a compliant Chinese 公文 `.docx`: AI drafts the text, a purpose-built
-typesetting engine writes 红头 / 发文字号 / 二号小标宋 / 三号仿宋 / 29pt fixed spacing / 版记三线 / mirrored page
-numbers per **`GB/T 9704-2012`**, then a 10-rule compliance self-check runs. Pure frontend, BYOK, ~¥0.01 a
-document.
-
-`JavaScript` · `docx` · `Web` · `Proprietary (buy-out licence)`
-
----
-
 > ### 🛠 [open-meetup](https://github.com/HankGuo/open-meetup) — *LAN-first real-time event workspace*
 >
 > Turns "host speaks, audience watches" into "host orchestrates, participants submit live, everyone sees the
@@ -120,7 +120,6 @@ The full set of public repositories, including earlier releases and content site
 | Project | What it is |
 |---|---|
 | **[colab-avatar-studio](https://github.com/HankGuo/colab-avatar-studio)** | Open-source AI digital human, zero local GPU — Wan2.2 + CosyVoice 3 + MuseTalk 1.5 on Colab GPUs, commercially clean |
-| **[FieldSpark-Agent](https://github.com/HankGuo/FieldSpark-Agent)** | Offline multimodal field-survey agent, verified on a 2018 Nokia X6 with no mocks |
 | **[dushe-2bti](https://github.com/HankGuo/dushe-2bti)** | 16-type personality diagnosis and visual long-image generator |
 | **[free-toolbox](https://github.com/HankGuo/free-toolbox)** | 12 verified free-tier Agent Skills packaging free developer tools |
 | **[workbuddy-exam-practice](https://github.com/HankGuo/workbuddy-exam-practice)** | Offline certification quiz app in a single self-contained HTML file |
@@ -129,6 +128,7 @@ The full set of public repositories, including earlier releases and content site
 | **[ai-weapon](https://github.com/HankGuo/ai-weapon)** | Flipbook card site of real AGI-era engineering decisions |
 | **[workbuddy-finance-webppt](https://github.com/HankGuo/workbuddy-finance-webppt)** | Single-file browser slide deck for the WorkBuddy finance workshop |
 | **[agent-battle](https://github.com/HankGuo/agent-battle)** | Multi-agent LLM debate arena with live SSE voting (archived) |
+| **[yizhi-chengwen](https://github.com/HankGuo/yizhi-chengwen)** | GB/T 9704 official-document generator — commercial product, proprietary licence (buy-out), not open source |
 
 Every repository carries a long-tail `topics` set, and the six flagship projects above also ship a curated
 `llms.txt` for AI retrieval — so they are reachable by search and by machine readers, not just by link.

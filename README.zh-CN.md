@@ -56,6 +56,20 @@
 
 `Kotlin` · `C++ JNI` · `SQLite` · `Apache-2.0`
 
+---
+
+<a href="https://github.com/HankGuo/FieldSpark-Agent">
+  <img src="https://raw.githubusercontent.com/HankGuo/FieldSpark-Agent/main/docs/assets/hero_field_survey.jpg" width="400" alt="FieldSpark Agent 外业巡检"/>
+</a>
+
+**[FieldSpark-Agent](https://github.com/HankGuo/FieldSpark-Agent)** —— *离线多模态外业巡检 Agent*
+
+外业人员把手机对准一株植物或一块岩石，Agent 离线比对带签名的知识包，返回鉴别要点 ——
+不上云、不 Mock。**2018 年款 Nokia X6（SD636）与华为 P30 Pro 真机无 Mock 跑通**，
+延迟与召回基准是实测公开的，不是嘴上说说。
+
+`Swift` · `Kotlin` · `Python` · `SQLite` · `llama.cpp-omni` · `MIT`
+
 ### 🛠 Agent 基础设施
 
 <a href="https://github.com/HankGuo/agent-matrix">
@@ -85,20 +99,6 @@ Windows 安装向导 / macOS zip（Intel + ARM）/ Linux AppImage 三端齐发�
 
 ---
 
-<a href="https://github.com/HankGuo/yizhi-chengwen">
-  <img src="https://raw.githubusercontent.com/HankGuo/yizhi-chengwen/main/docs/screenshots/03-成文预览.png" width="400" alt="一纸成文成文预览"/>
-</a>
-
-**[yizhi-chengwen](https://github.com/HankGuo/yizhi-chengwen)** —— *GB/T 9704 国标公文生成器*
-
-十秒从一句话需求到可直接使用的标准公文 `.docx`：AI 拟稿，自研排版引擎按 **`GB/T 9704-2012`** 写入
-红头 / 发文字号 / 二号小标宋标题 / 三号仿宋正文 / 29 磅固定行距 / 版记三线 / 单双页码外侧，
-再用 10 条规则自动质检。纯前端免安装，BYOK 自带接口，一篇成本约一分钱。
-
-`JavaScript` · `docx` · `Web` · `买断制商业授权`
-
----
-
 > ### 🛠 [open-meetup](https://github.com/HankGuo/open-meetup) —— *LAN 优先的线下活动实时工作台*
 >
 > 把「主持人讲 + 参与者看」升级成「主持人编排 + 参与者实时提交 + 全员同屏展示」——
@@ -115,7 +115,6 @@ Windows 安装向导 / macOS zip（Intel + ARM）/ Linux AppImage 三端齐发�
 | 项目 | 是什么 |
 |---|---|
 | **[colab-avatar-studio](https://github.com/HankGuo/colab-avatar-studio)** | 开源 AI 数字人，零本地显卡 —— Wan2.2 + CosyVoice 3 + MuseTalk 1.5 跑在 Colab 算力上，模型可商用 |
-| **[FieldSpark-Agent](https://github.com/HankGuo/FieldSpark-Agent)** | 离线多模态外业巡检 Agent，在 2018 年款 Nokia X6 上真机无 Mock 跑通 |
 | **[dushe-2bti](https://github.com/HankGuo/dushe-2bti)** | 16 型人格诊断与长图生成器 |
 | **[free-toolbox](https://github.com/HankGuo/free-toolbox)** | 12 个核验过免费额度的免费工具 Skill 闭环 |
 | **[workbuddy-exam-practice](https://github.com/HankGuo/workbuddy-exam-practice)** | 单文件自包含的离线认证题库自测应用 |
@@ -124,6 +123,7 @@ Windows 安装向导 / macOS zip（Intel + ARM）/ Linux AppImage 三端齐发�
 | **[ai-weapon](https://github.com/HankGuo/ai-weapon)** | AGI 实战兵器谱 —— 模型选型、工具避坑、行业断言的可翻页卡片站 |
 | **[workbuddy-finance-webppt](https://github.com/HankGuo/workbuddy-finance-webppt)** | WorkBuddy 财务工作坊课件 WebPPT 翻页版（整本打包进一个 HTML） |
 | **[agent-battle](https://github.com/HankGuo/agent-battle)** | 多 Agent 辩论竞技场，SSE 实时投票决出赢家（已归档） |
+| **[yizhi-chengwen](https://github.com/HankGuo/yizhi-chengwen)** | GB/T 9704 国标公文生成器 —— 商业产品，买断授权，非开源 |
 
 每个仓库都配了长尾 `topics`，上面 6 个代表作另配精选 `llms.txt` 供 AI 检索 ——
 **能被搜到，也能被机器读到** —— 而不只是靠链接传播。
