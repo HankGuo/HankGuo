@@ -65,8 +65,12 @@
 **[FieldSpark-Agent](https://github.com/HankGuo/FieldSpark-Agent)** —— *离线多模态外业巡检 Agent*
 
 外业人员把手机对准一株植物或一块岩石，Agent 离线比对带签名的知识包，返回鉴别要点 ——
-不上云、不 Mock。**2018 年款 Nokia X6（SD636）与华为 P30 Pro 真机无 Mock 跑通**，
-延迟与召回基准是实测公开的，不是嘴上说说。
+不上云、不 Mock。**2018 年款 Nokia X6（骁龙 636）与华为 P30 Pro 真机无 Mock 跑通**，
+基准数据公开 —— 包括难看的那部分：没有 `fp16` 的手机上，单张图像 ViT 编码要约 5 分钟。
+
+基于 [OpenBMB/MiniCPM-V-Apps](https://github.com/OpenBMB/MiniCPM-V-Apps) 与
+[tc-mb/llama.cpp-omni](https://github.com/tc-mb/llama.cpp-omni) 二次开发，
+归属见仓库 [`NOTICE`](https://github.com/HankGuo/FieldSpark-Agent/blob/main/NOTICE)。
 
 `Swift` · `Kotlin` · `Python` · `SQLite` · `llama.cpp-omni` · `MIT`
 

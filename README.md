@@ -68,8 +68,12 @@ Optical sharpness gating + CAS checksum means unverified input triggers a re-cap
 
 A surveyor points a phone at a plant or a rock; the agent identifies it against a signed,
 offline knowledge pack and returns the distinguishing rules — no cloud, no mock.
-**Verified unmocked on a 2018 Nokia X6 (SD636) and a Huawei P30 Pro**, with the latency
-and recall benchmark published rather than asserted.
+**Verified unmocked on a 2018 Nokia X6 (SD636) and a Huawei P30 Pro** — the benchmark is
+published, including the honest part: a 5-minute ViT encode on a phone with no `fp16`.
+
+Built as a second-generation work on [OpenBMB/MiniCPM-V-Apps](https://github.com/OpenBMB/MiniCPM-V-Apps)
+and [tc-mb/llama.cpp-omni](https://github.com/tc-mb/llama.cpp-omni); see the repo's
+[`NOTICE`](https://github.com/HankGuo/FieldSpark-Agent/blob/main/NOTICE).
 
 `Swift` · `Kotlin` · `Python` · `SQLite` · `llama.cpp-omni` · `MIT`
 
