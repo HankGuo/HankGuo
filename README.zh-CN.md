@@ -20,84 +20,87 @@
 
 ### 🔋 端侧与边缘多模态 AI
 
-<a href="https://github.com/HankGuo/closing-guard">
-  <img src="https://raw.githubusercontent.com/HankGuo/closing-guard/main/docs/screenshots/web_08_report.png" width="400" alt="Closing Guard 证据台账报告"/>
-</a>
+<table>
+<tr>
+<td valign="top" width="400"><img src="./assets/flagship/closing-guard.png" width="400" alt="Closing Guard 证据台账报告"/></td>
+<td valign="top">
+<strong><a href="https://github.com/HankGuo/closing-guard">closing-guard</a></strong> —— <em>本地优先的闭店安全智能体</em><br>
+一部旧安卓手机在打烊时核验卷帘门、门锁与射灯是否真的关掉 —— 端侧 <code>MiniCPM-V 4.7 1B</code> + <code>MiniCPM-OCR 1.0</code>（OpenBMB）——
+再写入一条<strong>SHA-256 哈希链证据账本</strong>：AI 核验过、店长签过字、篡改即失效，且全程不出设备。
+华为 P30 Pro 与 Apple M1 真机基准数据已公开，包括不好看的那部分。<br>
+<code>Python</code> · <code>FastAPI</code> · <code>Android JNI</code> · <code>React</code> · <code>Apache-2.0</code>
+</td>
+</tr>
+</table>
 
-**[closing-guard](https://github.com/HankGuo/closing-guard)** —— *本地优先的闭店安全智能体*
+<table>
+<tr>
+<td valign="top" width="400"><img src="./assets/flagship/chempair-agent.png" width="400" alt="ChemPair Agent 端侧危化品巡检界面"/></td>
+<td valign="top">
+<strong><a href="https://github.com/HankGuo/chempair-agent">chempair-agent</a></strong> —— <em>神经-符号危化品相容性与 SDS 编译器</em><br>
+神经感知与确定性推理解耦：视觉模型把杂乱包装读成结构化容器清单，规则引擎再按 <code>GB 15603-2022</code> 逐对裁决反应禁忌。
+光学清晰度门控 + CAS 校验位意味着读不准就触发复拍，<strong>绝不猜</strong>。中端安卓机上全程断网可跑。<br>
+<code>Kotlin</code> · <code>C++ JNI</code> · <code>SQLite</code> · <code>Apache-2.0</code>
+</td>
+</tr>
+</table>
 
-一部旧安卓手机在打烊时核验卷帘门、门锁与射灯是否真的关掉 —— 端侧 `MiniCPM-V 4.7 1B` + `MiniCPM-OCR 1.0` ——
-再写入一条**SHA-256 哈希链证据账本**：AI 核验过、店长签过字、篡改即失效，且全程不出设备。
-华为 P30 Pro 与 Apple M1 真机基准数据已公开。
-
-`Python` · `FastAPI` · `Android JNI` · `React` · `Apache-2.0`
-
----
-
-<a href="https://github.com/HankGuo/chempair-agent">
-  <img src="https://raw.githubusercontent.com/HankGuo/chempair-agent/main/core/eval/cases/case1_bleach_acid_tray.jpg" width="400" alt="ChemPair Agent 危化品托盘巡检"/>
-</a>
-
-**[chempair-agent](https://github.com/HankGuo/chempair-agent)** —— *神经-符号危化品相容性与 SDS 编译器*
-
-神经感知与确定性推理解耦：视觉模型把杂乱包装读成结构化容器清单，规则引擎再按 `GB 15603-2022` 逐对裁决
-反应禁忌。光学清晰度门控 + CAS 校验位意味着读不准就触发复拍，**绝不猜**。
-
-`Kotlin` · `C++ JNI` · `SQLite` · `Apache-2.0`
-
----
-
-<a href="https://github.com/HankGuo/FieldSpark-Agent">
-  <img src="https://raw.githubusercontent.com/HankGuo/FieldSpark-Agent/main/docs/assets/hero_field_survey.jpg" width="400" alt="FieldSpark Agent 外业巡检"/>
-</a>
-
-**[FieldSpark-Agent](https://github.com/HankGuo/FieldSpark-Agent)** —— *离线多模态外业巡检 Agent*
-
+<table>
+<tr>
+<td valign="top" width="400"><img src="./assets/flagship/fieldspark-agent.png" width="400" alt="FieldSpark Agent 离线工作台"/></td>
+<td valign="top">
+<strong><a href="https://github.com/HankGuo/FieldSpark-Agent">FieldSpark-Agent</a></strong> —— <em>离线多模态外业巡检 Agent</em><br>
 外业人员把手机对准一株植物或一块岩石，Agent 离线比对带签名的知识包，返回鉴别要点 ——
-不上云、不 Mock。**2018 年款 Nokia X6（骁龙 636）与华为 P30 Pro 真机无 Mock 跑通**，
-基准数据公开 —— 包括难看的那部分：没有 `fp16` 的手机上，单张图像 ViT 编码要约 5 分钟。
-
-基于 [OpenBMB/MiniCPM-V-Apps](https://github.com/OpenBMB/MiniCPM-V-Apps) 与
-[tc-mb/llama.cpp-omni](https://github.com/tc-mb/llama.cpp-omni) 二次开发，
-归属见仓库 [`NOTICE`](https://github.com/HankGuo/FieldSpark-Agent/blob/main/NOTICE)。
-
-`Swift` · `Kotlin` · `Python` · `SQLite` · `llama.cpp-omni` · `MIT`
+不上云、不 Mock。<strong>2018 年款 Nokia X6（骁龙 636）与华为 P30 Pro 真机无 Mock 跑通</strong>，
+基准数据公开 —— 包括难看的那部分：没有 <code>fp16</code> 的手机上，单张图像 ViT 编码要约 5 分钟。
+基于 OpenBMB/MiniCPM-V-Apps 与 llama.cpp-omni 二次开发，归属见仓库 NOTICE。<br>
+<code>Swift</code> · <code>Kotlin</code> · <code>Python</code> · <code>SQLite</code> · <code>llama.cpp-omni</code> · <code>MIT</code>
+</td>
+</tr>
+</table>
 
 ### 🛠 Agent 基础设施
 
-<a href="https://github.com/HankGuo/agent-matrix">
-  <img src="https://raw.githubusercontent.com/HankGuo/agent-matrix/main/docs/topology.svg" width="400" alt="Agent Matrix 拓扑"/>
-</a>
-
-**[agent-matrix](https://github.com/HankGuo/agent-matrix)** —— *Agent 注册、心跳监控与任务派发中心*
-
-目标机器**不用常驻 daemon** —— 每个 Agent 一次出站调用完成自助注册，之后持续上报心跳。
-WebUI 一键生成接入指令、实时看在线状态、下发文本任务。单 Go 二进制、SQLite、Docker、CI 齐备。
-
-`Go 1.26+` · `SQLite` · `Vanilla WebUI` · `MIT`
+<table>
+<tr>
+<td valign="top" width="400"><img src="./assets/flagship/agent-matrix.png" width="400" alt="Agent Matrix 任务派发看板"/></td>
+<td valign="top">
+<strong><a href="https://github.com/HankGuo/agent-matrix">agent-matrix</a></strong> —— <em>Agent 注册、心跳监控与任务派发中心</em><br>
+目标机器<strong>不用常驻 daemon</strong> —— 每个 Agent 一次出站调用完成自助注册，之后持续上报心跳。
+WebUI 一键生成接入指令、实时看在线状态、下发文本任务。单 Go 二进制 + 内嵌 SQLite，限流、Docker、CI 齐备 ——
+每台机器上不用再养一堆 systemd 单元。<br>
+<code>Go 1.26+</code> · <code>SQLite</code> · <code>Vanilla WebUI</code> · <code>MIT</code>
+</td>
+</tr>
+</table>
 
 ### 🖥 已交付桌面与网页工具
 
-<a href="https://github.com/HankGuo/video-studio">
-  <img src="https://raw.githubusercontent.com/HankGuo/video-studio/main/docs/screenshots/wall.png" width="400" alt="Video Studio 作品墙"/>
-</a>
-
-**[video-studio](https://github.com/HankGuo/video-studio)** —— *多模型 AI 视频创作工作台*
-
+<table>
+<tr>
+<td valign="top" width="400"><img src="./assets/flagship/video-studio.png" width="400" alt="Video Studio 模型工作台"/></td>
+<td valign="top">
+<strong><a href="https://github.com/HankGuo/video-studio">video-studio</a></strong> —— <em>多模型 AI 视频创作工作台</em><br>
 一个 API Key 接统一模型网关（MiniMax / 万相 / Seedance / 可灵），把原本要手写 API 请求的创作过程变成
-选模型 → 填参数 → 出片 → 落盘。任务队列持久化、SSE 流式回写、结果自动下载本地。
-Windows 安装向导 / macOS zip（Intel + ARM）/ Linux AppImage 三端齐发。
+选模型 → 填参数 → 出片 → 落盘。任务队列持久化、SSE 流式回写、结果自动下载本地，下载失败也不留孤儿文件。
+Windows 安装向导 / macOS zip（Intel + ARM）/ Linux AppImage 三端齐发。<br>
+<code>Electron</code> · <code>Node.js</code> · <code>SSE</code> · <code>MIT</code>
+</td>
+</tr>
+</table>
 
-`Electron` · `Node.js` · `SSE` · `MIT`
-
----
-
-> ### 🛠 [open-meetup](https://github.com/HankGuo/open-meetup) —— *LAN 优先的线下活动实时工作台*
->
-> 把「主持人讲 + 参与者看」升级成「主持人编排 + 参与者实时提交 + 全员同屏展示」——
-> 走局域网，所以场地断网也能继续用。发布活动 → 扫码签到 → 实时提交 → 同屏同步。
->
-> `TypeScript` · `React` · `Socket.IO` · `Node.js` · `MIT`
+<table>
+<tr>
+<td valign="top" width="400"><img src="./assets/flagship/open-meetup.png" width="400" alt="Open Meetup 实时提交作品墙"/></td>
+<td valign="top">
+<strong><a href="https://github.com/HankGuo/open-meetup">open-meetup</a></strong> —— <em>LAN 优先的线下活动实时工作台</em><br>
+把「主持人讲 + 参与者看」升级成「主持人编排 + 参与者实时提交 + 全员同屏展示」——
+走局域网，所以场地断网也能继续用。发布活动 → 扫码签到 → 实时提交与排名 → 同屏同步。
+自带批量压测模拟器，不用真拉一群人就能测压力路径。<br>
+<code>TypeScript</code> · <code>React</code> · <code>Socket.IO</code> · <code>Node.js</code> · <code>MIT</code>
+</td>
+</tr>
+</table>
 
 ---
 

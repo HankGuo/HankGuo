@@ -20,89 +20,75 @@ are published. Each one has CI, tests and governance files.
 
 ### 🔋 On-Device & Edge AI
 
-<a href="https://github.com/HankGuo/closing-guard">
-  <img src="https://raw.githubusercontent.com/HankGuo/closing-guard/main/docs/screenshots/web_08_report.png" width="400" alt="Closing Guard evidence ledger report"/>
-</a>
+<table>
+<tr>
+<td valign="top" width="400"><img src="./assets/flagship/closing-guard.png" width="400" alt="Closing Guard evidence ledger report"/></td>
+<td valign="top">
+<strong><a href="https://github.com/HankGuo/closing-guard">closing-guard</a></strong> — <em>Local-first store-closing safety agent</em><br>
+A reused Android phone verifies that the shutter, door and spotlights are actually off when the shop closes — on-device <code>MiniCPM-V 4.7 1B</code> + <code>MiniCPM-OCR 1.0</code> from OpenBMB — then writes a <strong>SHA-256 hash-chain evidence ledger</strong> that is tamper-evident, manager-signed, and never leaves the device. Benchmarks for the Huawei P30 Pro and Apple M1 are published, including the part that did not go well.<br>
+<code>Python</code> · <code>FastAPI</code> · <code>Android JNI</code> · <code>React</code> · <code>Apache-2.0</code>
+</td>
+</tr>
+</table>
 
-**[closing-guard](https://github.com/HankGuo/closing-guard)** — *Local-first store-closing safety agent*
+<table>
+<tr>
+<td valign="top" width="400"><img src="./assets/flagship/chempair-agent.png" width="400" alt="ChemPair Agent on-device hazmat screen"/></td>
+<td valign="top">
+<strong><a href="https://github.com/HankGuo/chempair-agent">chempair-agent</a></strong> — <em>Neuro-symbolic hazmat compatibility &amp; SDS compiler</em><br>
+Neural perception decoupled from deterministic reasoning: the vision model reads messy container labels into a structured inventory, then a rule engine adjudicates every pairwise reaction risk against <code>GB 15603-2022</code>. Optical sharpness gating + CAS checksum means unverified input triggers a re-capture, never a guess. Runs fully offline on a mid-range Android handset.<br>
+<code>Kotlin</code> · <code>C++ JNI</code> · <code>SQLite</code> · <code>Apache-2.0</code>
+</td>
+</tr>
+</table>
 
-A reused Android phone verifies that the shutter, door and spotlights are actually off when the shop closes —
-on-device `MiniCPM-V 4.7 1B` + `MiniCPM-OCR 1.0` — then writes a **SHA-256 hash-chain evidence ledger** that
-is tamper-evident, manager-signed, and never leaves the device. Benchmarks published for Huawei P30 Pro and
-Apple M1.
-
-`Python` · `FastAPI` · `Android JNI` · `React` · `Apache-2.0`
-
----
-
-<a href="https://github.com/HankGuo/chempair-agent">
-  <img src="https://raw.githubusercontent.com/HankGuo/chempair-agent/main/core/eval/cases/case1_bleach_acid_tray.jpg" width="400" alt="ChemPair Agent hazmat tray inspection"/>
-</a>
-
-**[chempair-agent](https://github.com/HankGuo/chempair-agent)** — *Neuro-symbolic hazmat compatibility & SDS compiler*
-
-Neural perception decoupled from deterministic reasoning: the vision model reads messy container labels into a
-structured inventory, then a rule engine adjudicates every pairwise reaction risk against `GB 15603-2022`.
-Optical sharpness gating + CAS checksum means unverified input triggers a re-capture, never a guess.
-
-`Kotlin` · `C++ JNI` · `SQLite` · `Apache-2.0`
-
----
-
-<a href="https://github.com/HankGuo/FieldSpark-Agent">
-  <img src="https://raw.githubusercontent.com/HankGuo/FieldSpark-Agent/main/docs/assets/hero_field_survey.jpg" width="400" alt="FieldSpark Agent field survey"/>
-</a>
-
-**[FieldSpark-Agent](https://github.com/HankGuo/FieldSpark-Agent)** — *Offline multimodal field-survey agent*
-
-A surveyor points a phone at a plant or a rock; the agent identifies it against a signed,
-offline knowledge pack and returns the distinguishing rules — no cloud, no mock.
-**Verified unmocked on a 2018 Nokia X6 (SD636) and a Huawei P30 Pro** — the benchmark is
-published, including the honest part: a 5-minute ViT encode on a phone with no `fp16`.
-
-Built as a second-generation work on [OpenBMB/MiniCPM-V-Apps](https://github.com/OpenBMB/MiniCPM-V-Apps)
-and [tc-mb/llama.cpp-omni](https://github.com/tc-mb/llama.cpp-omni); see the repo's
-[`NOTICE`](https://github.com/HankGuo/FieldSpark-Agent/blob/main/NOTICE).
-
-`Swift` · `Kotlin` · `Python` · `SQLite` · `llama.cpp-omni` · `MIT`
+<table>
+<tr>
+<td valign="top" width="400"><img src="./assets/flagship/fieldspark-agent.png" width="400" alt="FieldSpark Agent offline workbench"/></td>
+<td valign="top">
+<strong><a href="https://github.com/HankGuo/FieldSpark-Agent">FieldSpark-Agent</a></strong> — <em>Offline multimodal field-survey agent</em><br>
+A surveyor points a phone at a plant or a rock; the agent identifies it against a signed, offline knowledge pack and returns the distinguishing rules — no cloud, no mock. <strong>Verified unmocked on a 2018 Nokia X6 (SD636) and a Huawei P30 Pro</strong>, with the benchmark published, including the honest part: a 5-minute ViT encode on a phone with no <code>fp16</code>. Second-generation work on OpenBMB/MiniCPM-V-Apps — see the repo's NOTICE.<br>
+<code>Swift</code> · <code>Kotlin</code> · <code>Python</code> · <code>SQLite</code> · <code>llama.cpp-omni</code> · <code>MIT</code>
+</td>
+</tr>
+</table>
 
 ### 🛠 Agent Infrastructure
 
-<a href="https://github.com/HankGuo/agent-matrix">
-  <img src="https://raw.githubusercontent.com/HankGuo/agent-matrix/main/docs/topology.svg" width="400" alt="Agent Matrix topology"/>
-</a>
-
-**[agent-matrix](https://github.com/HankGuo/agent-matrix)** — *Agent registry, heartbeat monitor & task dispatcher*
-
-Target machines run **no resident daemon** — each agent self-registers in one outbound call and then reports
-heartbeats. The WebUI generates the exact setup command, tracks live online state, and dispatches text tasks.
-Single Go binary, SQLite, Docker, CI.
-
-`Go 1.26+` · `SQLite` · `Vanilla WebUI` · `MIT`
+<table>
+<tr>
+<td valign="top" width="400"><img src="./assets/flagship/agent-matrix.png" width="400" alt="Agent Matrix task dispatch dashboard"/></td>
+<td valign="top">
+<strong><a href="https://github.com/HankGuo/agent-matrix">agent-matrix</a></strong> — <em>Agent registry, heartbeat monitor &amp; task dispatcher</em><br>
+Target machines run <strong>no resident daemon</strong> — each agent self-registers in one outbound call and then reports heartbeats. The WebUI generates the exact setup command, tracks live online state, and dispatches text tasks. One Go binary with embedded SQLite, rate limiting, Docker and CI — no systemd units to babysit on every machine.<br>
+<code>Go 1.26+</code> · <code>SQLite</code> · <code>Vanilla WebUI</code> · <code>MIT</code>
+</td>
+</tr>
+</table>
 
 ### 🖥 Shipped Desktop & Web Tools
 
-<a href="https://github.com/HankGuo/video-studio">
-  <img src="https://raw.githubusercontent.com/HankGuo/video-studio/main/docs/screenshots/wall.png" width="400" alt="Video Studio work wall"/>
-</a>
+<table>
+<tr>
+<td valign="top" width="400"><img src="./assets/flagship/video-studio.png" width="400" alt="Video Studio model workbench"/></td>
+<td valign="top">
+<strong><a href="https://github.com/HankGuo/video-studio">video-studio</a></strong> — <em>Multi-model AI video workbench</em><br>
+One API key against a unified gateway (MiniMax / Wan / Seedance / Kling) turns hand-written API calls into picking a model and clicking generate. Durable task queue, SSE streaming status, results downloaded locally, and no orphan files left behind after a failed download. Windows installer, macOS zip (Intel + ARM), Linux AppImage.<br>
+<code>Electron</code> · <code>Node.js</code> · <code>SSE</code> · <code>MIT</code>
+</td>
+</tr>
+</table>
 
-**[video-studio](https://github.com/HankGuo/video-studio)** — *Multi-model AI video workbench*
-
-One API key against a unified gateway (MiniMax / Wan / Seedance / Kling) turns hand-written API calls into
-picking a model and clicking generate. Durable task queue, SSE streaming status, results downloaded locally.
-Windows installer, macOS zip (Intel + ARM), Linux AppImage.
-
-`Electron` · `Node.js` · `SSE` · `MIT`
-
----
-
-> ### 🛠 [open-meetup](https://github.com/HankGuo/open-meetup) — *LAN-first real-time event workspace*
->
-> Turns "host speaks, audience watches" into "host orchestrates, participants submit live, everyone sees the
-> same screen" — over a local network, so it keeps working when the venue wifi does not.
-> Publish → QR check-in → live submissions → shared-screen sync.
->
-> `TypeScript` · `React` · `Socket.IO` · `Node.js` · `MIT`
+<table>
+<tr>
+<td valign="top" width="400"><img src="./assets/flagship/open-meetup.png" width="400" alt="Open Meetup live submission wall"/></td>
+<td valign="top">
+<strong><a href="https://github.com/HankGuo/open-meetup">open-meetup</a></strong> — <em>LAN-first real-time event workspace</em><br>
+Turns "host speaks, audience watches" into "host orchestrates, participants submit live, everyone sees the same screen" — over a local network, so it keeps working when the venue wifi does not. Publish → QR check-in → live submissions with ranking → shared-screen sync. Shipped with a bulk-join simulator so the load path is testable without a crowd.<br>
+<code>TypeScript</code> · <code>React</code> · <code>Socket.IO</code> · <code>Node.js</code> · <code>MIT</code>
+</td>
+</tr>
+</table>
 
 ---
 
