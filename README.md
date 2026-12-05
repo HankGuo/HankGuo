@@ -12,17 +12,6 @@
 
 ---
 
-## 📮 公众号「算力白肉」
-
-<p align="center">
-  <img src="./assets/wechat_qr.jpg" alt="公众号「算力白肉」二维码" width="180"/>
-  <br/><br/>
-  <b>真实产研实录 · 不写 AI 味文章</b><br/>
-  <sub>这些仓库背后的取舍、踩坑与实测数据，都写在这里 · 微信扫一扫关注</sub>
-</p>
-
----
-
 ## Flagship Work — 6 Repositories
 
 Every project below ships something you can actually run — an app, an APK, a CLI or a deployable web tool —
@@ -155,9 +144,22 @@ Football — played most of my life, certified coach, still on the pitch on week
 
 - **Website**: [aichi.food](https://aichi.food) · [WorkBuddy Matrix](https://aichi.food/lab/#prod)
 - **Machine-readable index (`llms.txt`)**: [aichi.food/llms.txt](https://aichi.food/llms.txt)
-- **WeChat column**: 「算力白肉」 — engineering notes on practical AI systems · *scan the QR code above*
+- **WeChat column**: 「算力白肉」 — engineering notes on practical AI systems · search the ID on WeChat
 - **X**: [@HANK_G_](https://twitter.com/HANK_G_)
 - **Open source**: issues on the relevant repo, please.
+
+---
+
+<details>
+<summary><sub>微信公众号 · 扫码关注「算力白肉」</sub></summary>
+
+<p align="center">
+  <img src="./assets/wechat_qr.jpg" alt="公众号「算力白肉」二维码" width="180"/>
+  <br/><br/>
+  <sub>真实产研实录 · 不写 AI 味文章 —— 这些仓库背后的取舍、踩坑与实测数据</sub>
+</p>
+
+</details>
 
 ---
 

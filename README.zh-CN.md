@@ -12,17 +12,6 @@
 
 ---
 
-## 📮 公众号「算力白肉」
-
-<p align="center">
-  <img src="./assets/wechat_qr.jpg" alt="公众号「算力白肉」二维码" width="180"/>
-  <br/><br/>
-  <b>真实产研实录 · 不写 AI 味文章</b><br/>
-  <sub>这些仓库背后的取舍、踩坑与实测数据，都写在这里 · 微信扫一扫关注</sub>
-</p>
-
----
-
 ## 代表工程 —— 6 个开源仓库
 
 下面每一个都交付了真正能跑的东西 —— 应用、APK、命令行工具或可直接部署的网页工具 ——
@@ -150,9 +139,22 @@ Windows 安装向导 / macOS zip（Intel + ARM）/ Linux AppImage 三端齐发�
 
 - **个人网站**：[aichi.food](https://aichi.food) · [WorkBuddy 矩阵](https://aichi.food/lab/#prod)
 - **AI 检索索引（GEO / `llms.txt`）**：[aichi.food/llms.txt](https://aichi.food/llms.txt)
-- **公众号**：「算力白肉」 —— 写自工程师工作台的 AI 实战记录 · *扫上方二维码关注*
+- **公众号**：「算力白肉」 —— 写自工程师工作台的 AI 实战记录 · *微信搜索同名 ID 关注*
 - **X**：[@HANK_G_](https://twitter.com/HANK_G_)
 - **开源交流**：请在对应仓库提 issue。
+
+---
+
+<details>
+<summary><sub>微信公众号 · 扫码关注「算力白肉」</sub></summary>
+
+<p align="center">
+  <img src="./assets/wechat_qr.jpg" alt="公众号「算力白肉」二维码" width="180"/>
+  <br/><br/>
+  <sub>真实产研实录 · 不写 AI 味文章 —— 这些仓库背后的取舍、踩坑与实测数据</sub>
+</p>
+
+</details>
 
 ---
 
