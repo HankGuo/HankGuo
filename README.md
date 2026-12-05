@@ -25,7 +25,7 @@ are published. Each one has CI, tests and governance files.
 <td valign="top" width="400"><img src="./assets/flagship/closing-guard.png" width="400" alt="Closing Guard evidence ledger report"/></td>
 <td valign="top">
 <strong><a href="https://github.com/HankGuo/closing-guard">closing-guard</a></strong> — <em>Local-first store-closing safety agent</em><br>
-A reused Android phone verifies that the shutter, door and spotlights are actually off when the shop closes — on-device <code>MiniCPM-V 4.7 1B</code> + <code>MiniCPM-OCR 1.0</code> from OpenBMB — then writes a <strong>SHA-256 hash-chain evidence ledger</strong> that is tamper-evident, manager-signed, and never leaves the device. Benchmarks for the Huawei P30 Pro and Apple M1 are published, including the part that did not go well.<br>
+A reused Android phone verifies that the shutter, door and spotlights are actually off when the shop closes — on-device <code>MiniCPM-V 4.7 1B</code> + <code>MiniCPM-OCR 1.0</code> from OpenBMB — then writes a <strong>SHA-256 hash-chain evidence ledger</strong> that is tamper-evident, manager-signed, and never leaves the device. Benchmarks are published: <code>142 ms</code> hard block on an open flame and <code>87.5%</code> verdict accuracy with <code>0</code> false pass.<br>
 <code>Python</code> · <code>FastAPI</code> · <code>Android JNI</code> · <code>React</code> · <code>Apache-2.0</code>
 </td>
 </tr>
@@ -36,7 +36,7 @@ A reused Android phone verifies that the shutter, door and spotlights are actual
 <td valign="top" width="400"><img src="./assets/flagship/chempair-agent.png" width="400" alt="ChemPair Agent on-device hazmat screen"/></td>
 <td valign="top">
 <strong><a href="https://github.com/HankGuo/chempair-agent">chempair-agent</a></strong> — <em>Neuro-symbolic hazmat compatibility &amp; SDS compiler</em><br>
-Neural perception decoupled from deterministic reasoning: the vision model reads messy container labels into a structured inventory, then a rule engine adjudicates every pairwise reaction risk against <code>GB 15603-2022</code>. Optical sharpness gating + CAS checksum means unverified input triggers a re-capture, never a guess. Runs fully offline on a mid-range Android handset.<br>
+Neural perception decoupled from deterministic reasoning: the vision model reads messy container labels into a structured inventory, then a rule engine adjudicates every pairwise reaction risk against <code>GB 15603-2022</code>. Optical sharpness gating + CAS checksum means unverified input triggers a re-capture, never a guess. Verified end to end, in airplane mode, on a 2018 Nokia X6 (SD636) and a Huawei P30 Pro.<br>
 <code>Kotlin</code> · <code>C++ JNI</code> · <code>SQLite</code> · <code>Apache-2.0</code>
 </td>
 </tr>
@@ -47,7 +47,7 @@ Neural perception decoupled from deterministic reasoning: the vision model reads
 <td valign="top" width="400"><img src="./assets/flagship/fieldspark-agent.png" width="400" alt="FieldSpark Agent offline workbench"/></td>
 <td valign="top">
 <strong><a href="https://github.com/HankGuo/FieldSpark-Agent">FieldSpark-Agent</a></strong> — <em>Offline multimodal field-survey agent</em><br>
-A surveyor points a phone at a plant or a rock; the agent identifies it against a signed, offline knowledge pack and returns the distinguishing rules — no cloud, no mock. <strong>Verified unmocked on a 2018 Nokia X6 (SD636) and a Huawei P30 Pro</strong>, with the benchmark published, including the honest part: a 5-minute ViT encode on a phone with no <code>fp16</code>. Second-generation work on OpenBMB/MiniCPM-V-Apps — see the repo's NOTICE.<br>
+A surveyor points a phone at a plant or a rock; the agent identifies it against a signed, offline knowledge pack and returns the distinguishing rules — no cloud, no mock. <strong>Verified unmocked on a 2018 Nokia X6 (SD636) and a Huawei P30 Pro</strong>, with the benchmark published, including the honest part: a 5-minute ViT encode on a phone with no <code>fp16</code>. Second-generation work on <a href="https://github.com/OpenBMB/MiniCPM-V-Apps">OpenBMB/MiniCPM-V-Apps</a> and <a href="https://github.com/tc-mb/llama.cpp-omni">tc-mb/llama.cpp-omni</a> — attribution in the repo's <a href="https://github.com/HankGuo/FieldSpark-Agent/blob/main/NOTICE">NOTICE</a>.<br>
 <code>Swift</code> · <code>Kotlin</code> · <code>Python</code> · <code>SQLite</code> · <code>llama.cpp-omni</code> · <code>MIT</code>
 </td>
 </tr>
@@ -60,7 +60,7 @@ A surveyor points a phone at a plant or a rock; the agent identifies it against 
 <td valign="top" width="400"><img src="./assets/flagship/agent-matrix.png" width="400" alt="Agent Matrix task dispatch dashboard"/></td>
 <td valign="top">
 <strong><a href="https://github.com/HankGuo/agent-matrix">agent-matrix</a></strong> — <em>Agent registry, heartbeat monitor &amp; task dispatcher</em><br>
-Target machines run <strong>no resident daemon</strong> — each agent self-registers in one outbound call and then reports heartbeats. The WebUI generates the exact setup command, tracks live online state, and dispatches text tasks. One Go binary with embedded SQLite, rate limiting, Docker and CI — no systemd units to babysit on every machine.<br>
+Target machines run <strong>no resident daemon</strong> — each agent self-registers in one outbound call and then reports heartbeats. The WebUI generates the exact setup command, tracks live online state, and dispatches text tasks. One Go binary with embedded SQLite, rate limiting, Docker and CI — nothing to babysit on every agent machine.<br>
 <code>Go 1.26+</code> · <code>SQLite</code> · <code>Vanilla WebUI</code> · <code>MIT</code>
 </td>
 </tr>

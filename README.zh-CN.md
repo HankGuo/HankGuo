@@ -27,7 +27,7 @@
 <strong><a href="https://github.com/HankGuo/closing-guard">closing-guard</a></strong> —— <em>本地优先的闭店安全智能体</em><br>
 一部旧安卓手机在打烊时核验卷帘门、门锁与射灯是否真的关掉 —— 端侧 <code>MiniCPM-V 4.7 1B</code> + <code>MiniCPM-OCR 1.0</code>（OpenBMB）——
 再写入一条<strong>SHA-256 哈希链证据账本</strong>：AI 核验过、店长签过字、篡改即失效，且全程不出设备。
-华为 P30 Pro 与 Apple M1 真机基准数据已公开，包括不好看的那部分。<br>
+真机基准数据已公开：明火硬阻断 <code>142ms</code>，Apple M1 端到端判定准确率 <code>87.5%</code>、零误放行。<br>
 <code>Python</code> · <code>FastAPI</code> · <code>Android JNI</code> · <code>React</code> · <code>Apache-2.0</code>
 </td>
 </tr>
@@ -39,7 +39,8 @@
 <td valign="top">
 <strong><a href="https://github.com/HankGuo/chempair-agent">chempair-agent</a></strong> —— <em>神经-符号危化品相容性与 SDS 编译器</em><br>
 神经感知与确定性推理解耦：视觉模型把杂乱包装读成结构化容器清单，规则引擎再按 <code>GB 15603-2022</code> 逐对裁决反应禁忌。
-光学清晰度门控 + CAS 校验位意味着读不准就触发复拍，<strong>绝不猜</strong>。中端安卓机上全程断网可跑。<br>
+光学清晰度门控 + CAS 校验位意味着读不准就触发复拍，<strong>绝不猜</strong>。
+已在 2018 年款 Nokia X6（骁龙 636）与华为 P30 Pro 上，开飞行模式端到端真机跑通。<br>
 <code>Kotlin</code> · <code>C++ JNI</code> · <code>SQLite</code> · <code>Apache-2.0</code>
 </td>
 </tr>
@@ -53,7 +54,9 @@
 外业人员把手机对准一株植物或一块岩石，Agent 离线比对带签名的知识包，返回鉴别要点 ——
 不上云、不 Mock。<strong>2018 年款 Nokia X6（骁龙 636）与华为 P30 Pro 真机无 Mock 跑通</strong>，
 基准数据公开 —— 包括难看的那部分：没有 <code>fp16</code> 的手机上，单张图像 ViT 编码要约 5 分钟。
-基于 OpenBMB/MiniCPM-V-Apps 与 llama.cpp-omni 二次开发，归属见仓库 NOTICE。<br>
+基于 <a href="https://github.com/OpenBMB/MiniCPM-V-Apps">OpenBMB/MiniCPM-V-Apps</a> 与
+<a href="https://github.com/tc-mb/llama.cpp-omni">tc-mb/llama.cpp-omni</a> 二次开发，
+归属见仓库 <a href="https://github.com/HankGuo/FieldSpark-Agent/blob/main/NOTICE">NOTICE</a>。<br>
 <code>Swift</code> · <code>Kotlin</code> · <code>Python</code> · <code>SQLite</code> · <code>llama.cpp-omni</code> · <code>MIT</code>
 </td>
 </tr>
@@ -68,7 +71,7 @@
 <strong><a href="https://github.com/HankGuo/agent-matrix">agent-matrix</a></strong> —— <em>Agent 注册、心跳监控与任务派发中心</em><br>
 目标机器<strong>不用常驻 daemon</strong> —— 每个 Agent 一次出站调用完成自助注册，之后持续上报心跳。
 WebUI 一键生成接入指令、实时看在线状态、下发文本任务。单 Go 二进制 + 内嵌 SQLite，限流、Docker、CI 齐备 ——
-每台机器上不用再养一堆 systemd 单元。<br>
+每台 Agent 机器上不用再养常驻进程。<br>
 <code>Go 1.26+</code> · <code>SQLite</code> · <code>Vanilla WebUI</code> · <code>MIT</code>
 </td>
 </tr>
