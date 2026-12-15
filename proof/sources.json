@@ -1,0 +1,22 @@
+{
+  "open-meetup": {
+    "commit": "14ee9b28d3839ce39466db801a6a4d26a7b33e70",
+    "files": {
+      "server/src/peer.ts": "8424bdc5c7022357c9f1497f437fc1e9ea77bfe5e498706daed9165f5c14e260",
+      "client/src/peer.ts": "b1e5e77e6cfa3eb92e1dc388e290fd7842a1856da7ed7f8278faddacc5e8e086"
+    }
+  },
+  "video-studio": {
+    "commit": "617d951206b57792eca76d91e84c8c2f5422e477",
+    "files": {
+      "renderer/story.js": "4576a5505fc99286a5aca56f91866431cd4a0cf2afcccc5433546920d2d868e0"
+    }
+  },
+  "agent-matrix": {
+    "commit": "fef4a7339d28aeda153a1dc9239ae0c78bf2b749",
+    "files": {
+      "web/run-engine.js": "eb2a62f8ac0784398177596670c15f0b195a7ab081ca39c1f978e1df391e32f7",
+      "test/paired-runs.json": "b2d5aa53eb21ab1ed1f083a45d6712e97f09ecf33d04f3ced67796695c327aab"
+    }
+  }
+}

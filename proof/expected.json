@@ -1,0 +1,24 @@
+{
+  "meetup": {
+    "duringDiscussion": null,
+    "first": 4,
+    "second": 3,
+    "changeAInPercentagePoints": 41.7,
+    "secondRoundWithTwoVotes": null
+  },
+  "video": {
+    "planned": [4, 6, 5],
+    "measured": [1, 1.25, 0.9],
+    "fps": 24,
+    "frames": [24, 30, 21],
+    "rejectedStalePick": true
+  },
+  "agents": {
+    "wallMs": [3100, 4800],
+    "tokens": [1700, 2650],
+    "errors": [0, 1],
+    "reasonsAt20": ["errors", "time", "tokens"],
+    "reasonsAt60": ["errors"],
+    "control": []
+  }
+}

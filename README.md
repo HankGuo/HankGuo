@@ -6,6 +6,14 @@ I lead software engineering and build systems around real operating constraints:
 
 [Website and contact](https://aichi.food) · [中文](./README.zh-CN.md)
 
+## Three decisions you can verify
+
+**Who changed their vote? How many frames are in a 15-second plan? Would a 60% budget increase clear an agent run?**
+
+[Make a call, reveal the evidence or replay the three project engines →](./proof/README.md)
+
+Synthetic inputs, pinned source. No install needed to work through the cases on GitHub.
+
 ## Featured: Open Meetup
 
 See whether a workshop is ready to move on: the host starts a check-in, participants can answer or skip, and the host downloads aggregate results without names or individual answers.
@@ -22,9 +30,9 @@ Actual local demo with fictional participants (Chinese UI). **Pilot:** one room 
 
 | Project | What to try and what to expect |
 |---|---|
-| [**Open Meetup**](https://github.com/HankGuo/open-meetup) | **Live workshops.** Run a room on a local network, collect images and links from participants, and show submissions on a shared screen. A healthy local network is required. [Quickstart and demo](https://github.com/HankGuo/open-meetup#readme). |
-| [**Video Studio**](https://github.com/HankGuo/video-studio) | **AI video jobs.** Submit to a supported model through a gateway, track the job, and download the result locally. The gateway processes inputs and bills for generation. [Builds](https://github.com/HankGuo/video-studio/releases). |
-| [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | **Agent team oversight.** See which agents have checked in, distribute tasks, and review returned work. A heartbeat indicates a recent check-in, not successful delivery. [Setup](https://github.com/HankGuo/agent-matrix#readme). |
+| [**Open Meetup**](https://github.com/HankGuo/open-meetup) | **Live workshops.** Compare a private first vote with a post-discussion vote without matching individual answers. [Try the two ballots on a LAN](https://github.com/HankGuo/open-meetup/blob/release-readiness/2026-12-15/docs/peer-instruction.md). |
+| [**Video Studio**](https://github.com/HankGuo/video-studio) | **Video production.** Retake one shot without losing the other picks. [Plan a cut locally](https://github.com/HankGuo/video-studio/blob/release-readiness/2026-12-15/docs/shot-board.md); model submissions can cost money. |
+| [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | **Agent operations.** Compare two trace exports for time, tokens and errors. [Run an offline regression check](https://github.com/HankGuo/agent-matrix/blob/release-readiness/2026-12-15/docs/run-diff.md). |
 
 <table>
 <tr>

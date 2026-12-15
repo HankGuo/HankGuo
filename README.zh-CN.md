@@ -6,6 +6,14 @@
 
 [个人网站与联系](https://aichi.food) · [English](./README.md)
 
+## 可以当场验的三个判断
+
+**讨论后，能查出谁改了票？15 秒分镜能交出多少帧？开销增加不到 60%，Agent 就能过关？**
+
+[先猜，再展开答案，或在本地复跑三个项目的代码 →](./proof/README.zh-CN.md)
+
+示例用模拟数据，固定源码版本，直接在 GitHub 阅读不需要安装。
+
 ## 重点项目：Open Meetup
 
 工作坊要不要进入下一步？主持人发起进度检查，学员可以答、也可以跳过；主持人只看汇总，导出的 CSV 不含姓名或个人答案。
@@ -22,9 +30,9 @@
 
 | 项目 | 可以试什么，有什么边界 |
 |---|---|
-| [**Open Meetup**](https://github.com/HankGuo/open-meetup) | **线下工作坊。** 在局域网开房间，收学员提交的图片和链接，上大屏一起看。现场局域网必须可用。[快速开始与演示](https://github.com/HankGuo/open-meetup#readme)。 |
-| [**Video Studio**](https://github.com/HankGuo/video-studio) | **多模型视频任务。** 从网关提交到支持的模型，跟踪进度，把结果下载到本机。生成素材由网关处理，模型费用由网关计费。[下载版本](https://github.com/HankGuo/video-studio/releases)。 |
-| [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | **多 Agent 协作看板。** 查看哪些 Agent 最近上线、给它们分任务、查回传成果。心跳只代表最近有上报，不代表任务成功。[接入说明](https://github.com/HankGuo/agent-matrix#readme)。 |
+| [**Open Meetup**](https://github.com/HankGuo/open-meetup) | **线下工作坊。** 先独立投票，讨论后再投，只看整体变化，不追踪个人答案。[在局域网试一次](https://github.com/HankGuo/open-meetup/blob/release-readiness/2026-12-15/docs/peer-instruction.md)。 |
+| [**Video Studio**](https://github.com/HankGuo/video-studio) | **视频制作。** 只重拍一镜，其他选片不变。[本地规划分镜和剪辑交接](https://github.com/HankGuo/video-studio/blob/release-readiness/2026-12-15/docs/shot-board.md)；提交模型生成可能计费。 |
+| [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | **Agent 运维。** 拿两份运行记录复核耗时、Token 和错误变化。[离线复跑示例](https://github.com/HankGuo/agent-matrix/blob/release-readiness/2026-12-15/docs/run-diff.md)。 |
 
 <table>
 <tr>
