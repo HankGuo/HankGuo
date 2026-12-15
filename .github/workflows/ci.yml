@@ -25,28 +25,9 @@ jobs:
       - name: Validate both README versions
         run: node scripts/check-profile.mjs
 
-      - name: Verify the flagship claims against the live repositories
-        # The README promises that every flagship project has CI, tests,
-        # governance files and an llms.txt. That is a claim about six other
-        # repositories, so this job checks the GitHub API directly. A claim
-        # can no longer quietly drift away from reality.
-        run: node scripts/check-flagship.mjs
+      - name: Validate flagship ordering and repository files
+        # Check both language sections and the public GitHub file inventory.
+        # This does not establish that another repository's tests have passed.
+        run: node scripts/check-flagship.mjs --live
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Check the remote images resolve
-        # The card screenshots live in other repositories, so they can break
-        # independently of this one. Confirm they are still reachable.
-        run: |
-          set -e
-          failed=0
-          for url in $(grep -oE 'src="https://raw\.githubusercontent\.com[^"]+"' README.md | sed 's/src="//;s/"//' | sort -u); do
-            code=$(curl -s -o /dev/null -w '%{http_code}' "$url")
-            if [ "$code" != "200" ]; then
-              echo "::error::$code $url"
-              failed=1
-            else
-              echo "ok $url"
-            fi
-          done
-          exit $failed

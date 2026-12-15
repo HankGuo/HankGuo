@@ -1,27 +1,26 @@
 #!/usr/bin/env node
 /**
- * Verifies the README's flagship claims against the live repositories.
- *
- * The profile README states that each flagship project "has CI, tests and
- * governance files". That is a claim about six OTHER repositories, so nothing
- * in this repository can enforce it — until now. This script asks the GitHub
- * API whether each flagship really has:
+ * Validates that both profile READMEs give the same six projects the same
+ * placement. An optional repository inventory checks for:
  *
  *   - at least one GitHub Actions workflow
  *   - at least one test file
  *   - SECURITY.md, CONTRIBUTING.md and CODE_OF_CONDUCT.md
- *   - a reachable llms.txt (the README also promises one per flagship)
+ *   - an llms.txt file
  *
- * It also checks that both README versions actually present the same set of
- * flagship projects, so the English and Chinese versions cannot drift apart.
+ * File presence is maintenance evidence, not proof that tests pass.
  *
- * Usage: node scripts/check-flagship.mjs
+ * Usage:
+ *   node scripts/check-flagship.mjs                      # local profile structure
+ *   node scripts/check-flagship.mjs --live               # GitHub repository trees
+ *   node scripts/check-flagship.mjs --checkout-root PATH # repository trees at origin/main
  * Exits non-zero with a list of problems when anything is wrong.
  *
  * The GitHub API is rate-limited for anonymous requests. Set GITHUB_TOKEN to
  * raise the limit; without it the script still works, just less comfortably.
  */
 import { readFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -29,20 +28,25 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OWNER = 'HankGuo';
 const BRANCH = 'main';
 
-const FILES = ['README.md', 'README.zh-CN.md'];
-
+const FILES = [
+  ['README.md', 'Selected Work', 'More Repositories'],
+  ['README.zh-CN.md', '代表项目', '更多仓库'],
+];
 const FLAGSHIP = [
-  'closing-guard',
-  'chempair-agent',
-  'FieldSpark-Agent',
-  'agent-matrix',
-  'video-studio',
-  'open-meetup',
+  'open-meetup', 'video-studio', 'agent-matrix',
+  'closing-guard', 'FieldSpark-Agent', 'chempair-agent',
 ];
 
 const GOVERNANCE = ['SECURITY.md', 'CONTRIBUTING.md', 'CODE_OF_CONDUCT.md'];
 
 const problems = [];
+const args = process.argv.slice(2);
+const live = args.length === 1 && args[0] === '--live';
+const checkoutRoot = args.length === 2 && args[0] === '--checkout-root' ? resolve(args[1]) : null;
+if (args.length && !live && !checkoutRoot) {
+  console.error('Use --live or --checkout-root PATH, or run with no options for local profile checks.');
+  process.exit(2);
+}
 const headers = {
   Accept: 'application/vnd.github+json',
   'X-GitHub-Api-Version': '2022-11-28',
@@ -63,6 +67,18 @@ async function api(path) {
 }
 
 async function listFiles(repo) {
+  if (checkoutRoot) {
+    try {
+      const output = execFileSync('git', ['ls-tree', '-r', '--name-only', '-z', `origin/${BRANCH}`], {
+        cwd: resolve(checkoutRoot, repo),
+        encoding: 'utf8',
+      });
+      return output.split('\0').filter(Boolean);
+    } catch (error) {
+      problems.push(`${repo}: could not read origin/${BRANCH} from the local checkout (${error.message})`);
+      return null;
+    }
+  }
   const tree = await api(`/repos/${OWNER}/${repo}/git/trees/${BRANCH}?recursive=1`);
   if (!tree) {
     problems.push(`${repo}: could not read the file tree`);
@@ -91,49 +107,37 @@ const TEST_PATTERNS = [
 
 const isTestFile = (p) => TEST_PATTERNS.some((re) => re.test(p));
 
-for (const repo of FLAGSHIP) {
-  const files = await listFiles(repo);
-  if (!files) continue;
+if (live || checkoutRoot) {
+  for (const repo of FLAGSHIP) {
+    const files = await listFiles(repo);
+    if (!files) continue;
 
-  const hasWorkflow = files.some((p) => p.startsWith('.github/workflows/') && p.endsWith('.yml'));
-  if (!hasWorkflow) problems.push(`${repo}: no GitHub Actions workflow, but the README claims CI`);
+    const hasWorkflow = files.some((p) => /^\.github\/workflows\/.+\.ya?ml$/.test(p));
+    if (!hasWorkflow) problems.push(`${repo}: no GitHub Actions workflow found`);
 
-  if (!files.some(isTestFile)) {
-    problems.push(`${repo}: no test file found, but the README claims tests`);
-  }
+    if (!files.some(isTestFile)) problems.push(`${repo}: no test file found`);
 
-  for (const doc of GOVERNANCE) {
-    if (!files.includes(doc)) {
-      problems.push(`${repo}: missing ${doc}, but the README claims governance files`);
+    for (const doc of GOVERNANCE) {
+      if (!files.includes(doc)) problems.push(`${repo}: missing ${doc}`);
     }
-  }
 
-  if (!files.includes('llms.txt')) {
-    problems.push(`${repo}: missing llms.txt, but the README promises one per flagship`);
+    if (!files.includes('llms.txt')) problems.push(`${repo}: missing llms.txt`);
   }
 }
 
-// Both README versions must present the same flagship set.
-for (const file of FILES) {
+for (const [file, heading, nextHeading] of FILES) {
   const text = readFileSync(resolve(ROOT, file), 'utf8');
-  for (const repo of FLAGSHIP) {
-    if (!text.includes(`github.com/${OWNER}/${repo}`)) {
-      problems.push(`${file}: flagship ${repo} is not presented`);
-    }
+  const first = text.indexOf(`\n## ${heading}\n`);
+  const last = text.indexOf(`\n## ${nextHeading}\n`);
+  if (first < 0 || last <= first) {
+    problems.push(`${file}: selected-work section is missing or out of order`);
+    continue;
   }
-  // The flagship section must not exceed the six projects GitHub can pin.
-  const section = text.split(/##\s+(?:More Repositories|更多仓库)/)[0];
-  const presented = [...section.matchAll(new RegExp(`github\\.com/${OWNER}/([A-Za-z0-9._-]+)`, 'g'))].map(
-    (m) => m[1],
-  );
-  const unique = [...new Set(presented)];
-  if (unique.length > 6) {
-    problems.push(`${file}: the flagship section presents ${unique.length} projects, GitHub pins at most 6`);
-  }
-  for (const repo of unique) {
-    if (!FLAGSHIP.includes(repo)) {
-      problems.push(`${file}: ${repo} is presented as flagship but is not on the checked list`);
-    }
+  const section = text.slice(first, last);
+  const names = [...section.matchAll(new RegExp(`\\]\\(https://github\\.com/${OWNER}/([A-Za-z0-9._-]+)\\)`, 'g'))];
+  const presented = names.map((match) => match[1]);
+  if (JSON.stringify(presented) !== JSON.stringify(FLAGSHIP)) {
+    problems.push(`${file}: flagship order differs (found: ${presented.join(', ')})`);
   }
 }
 
@@ -143,4 +147,5 @@ if (problems.length) {
   process.exit(1);
 }
 
-console.log(`Flagship check passed: ${FLAGSHIP.length} projects verified (${FILES.join(', ')})`);
+const mode = live ? 'GitHub file inventory' : checkoutRoot ? 'local file inventory' : 'profile structure';
+console.log(`Flagship check passed: ${FLAGSHIP.length} projects (${mode})`);

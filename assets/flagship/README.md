@@ -1,6 +1,6 @@
 # Flagship thumbnails
 
-One uniform 16:9 card image per flagship project, used by the profile README.
+One 16:9 screenshot per flagship project. The profile uses selected images.
 Every file is a **real screenshot of the running product** — no mock-ups, no
 generated artwork.
 

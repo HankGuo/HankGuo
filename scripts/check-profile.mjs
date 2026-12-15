@@ -26,20 +26,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const FILES = ['README.md', 'README.zh-CN.md'];
 
-// The repositories the README presents as flagship work. The README claims
-// that each of them has CI, tests and governance files — this list is what
-// scripts/check-flagship.mjs verifies against the live repositories, so a
-// claim can never quietly drift away from reality.
-const FLAGSHIP = [
-  'closing-guard',
-  'chempair-agent',
-  'FieldSpark-Agent',
-  'agent-matrix',
-  'video-studio',
-  'open-meetup',
-];
-
 const problems = [];
+const linkSets = [];
 
 for (const file of FILES) {
   const path = resolve(ROOT, file);
@@ -108,6 +96,19 @@ for (const file of FILES) {
       problems.push(`${label}: link target not found -> ${link}`);
     }
   }
+  const otherVersion = FILES.find((name) => name !== file);
+  if (!links.includes(`./${otherVersion}`)) {
+    problems.push(`${label}: missing the language switch to ${otherVersion}`);
+  }
+  // The labels are translated, but visitors in both languages get the same destinations.
+  const outbound = [...text.matchAll(/\]\((https:\/\/[^)]+)\)/g)].map((m) => m[1]);
+  linkSets.push([...new Set(outbound)].sort());
+}
+
+if (linkSets.length === FILES.length && JSON.stringify(linkSets[0]) !== JSON.stringify(linkSets[1])) {
+  const left = linkSets[0].filter((url) => !linkSets[1].includes(url));
+  const right = linkSets[1].filter((url) => !linkSets[0].includes(url));
+  problems.push(`language link sets differ: English-only [${left.join(', ')}]; Chinese-only [${right.join(', ')}]`);
 }
 
 if (problems.length) {
