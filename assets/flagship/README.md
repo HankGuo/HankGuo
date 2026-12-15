@@ -33,3 +33,9 @@ screens would not be empty:
 
 The three participant names and task titles are demo placeholders. No customer
 data, no production instance and no fabricated "real" photo is involved.
+
+`open-meetup-workshop-preview.webp` is a separate preview made from three
+screens captured in a running local pilot build. Fictional participants joined
+as isolated browser sessions. The panels show a host starting a check-in, an
+optional participant answer, and the aggregate view with CSV export. The
+preview is not a record of a customer workshop.

@@ -6,6 +6,16 @@ I lead software engineering and build systems around real operating constraints:
 
 [Website and contact](https://aichi.food) · [中文](./README.zh-CN.md)
 
+## Featured: Open Meetup
+
+See whether a workshop is ready to move on: the host starts a check-in, participants can answer or skip, and the host downloads aggregate results without names or individual answers.
+
+[![Three actual Open Meetup screens: host starts a check-in, a participant selects a response, and the host sees totals and a CSV download.](./assets/flagship/open-meetup-workshop-preview.webp)](https://github.com/HankGuo/open-meetup/blob/release-readiness/2026-12-15/docs/workshop-pilot.md)
+
+Actual local demo with fictional participants (Chinese UI). **Pilot:** one room on a shared LAN; download reports before closing.
+
+[Workshop pilot guide](https://github.com/HankGuo/open-meetup/blob/release-readiness/2026-12-15/docs/workshop-pilot.md) · [Run from source](https://github.com/HankGuo/open-meetup/tree/release-readiness/2026-12-15)
+
 ## Selected Work
 
 ### Try the workflow

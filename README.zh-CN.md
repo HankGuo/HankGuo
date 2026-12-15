@@ -6,6 +6,16 @@
 
 [个人网站与联系](https://aichi.food) · [English](./README.md)
 
+## 重点项目：Open Meetup
+
+工作坊要不要进入下一步？主持人发起进度检查，学员可以答、也可以跳过；主持人只看汇总，导出的 CSV 不含姓名或个人答案。
+
+[![Open Meetup 三张实际运行界面：主持人发起进度检查、学员选择答复、主持人查看汇总并下载 CSV。](./assets/flagship/open-meetup-workshop-preview.webp)](https://github.com/HankGuo/open-meetup/blob/release-readiness/2026-12-15/docs/workshop-pilot.md)
+
+实际在本地运行，使用虚构参与者。**试点范围：**同一局域网、单房间，关房前下载报表。
+
+[工作坊试点指南](https://github.com/HankGuo/open-meetup/blob/release-readiness/2026-12-15/docs/workshop-pilot.md) · [从源码运行](https://github.com/HankGuo/open-meetup/tree/release-readiness/2026-12-15)
+
 ## 代表项目
 
 ### 先试三个工作流
