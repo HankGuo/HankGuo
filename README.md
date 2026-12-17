@@ -12,9 +12,9 @@ I lead software engineering and build systems around real operating constraints:
 
 | Project | 90-second walkthrough | What is verified |
 |---|---|---|
-| [**HandoffProof Desk**](https://github.com/HankGuo/handoffproof) | [Open the operator queue](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/01-operator-queue.png), then [see the review screen](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/02-reviewer-mobile.png). | Reconcile a WeChat Pay bill and an ERP ledger before sign-off. Screens use synthetic data; no payments or accounting entries are made. |
-| [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | [Read the paired-run example](https://github.com/HankGuo/agent-matrix/blob/main/docs/cohort.md). Ask: can a better average still block a release? | An offline, paired comparison for critical tasks. Missing evidence needs review; an improvement elsewhere does not excuse a critical regression. |
-| [**Open Meetup**](https://github.com/HankGuo/open-meetup) | [Follow a workshop trial](https://github.com/HankGuo/open-meetup/blob/main/docs/trial-lab.md) from a failed step to a retest by the same observer. | A host, maker, and observer can check one workflow in a trusted LAN pilot. Demo sessions are not customer adoption. |
+| [**HandoffProof**](https://github.com/HankGuo/handoffproof) | [Open the operator queue](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/01-operator-queue.png), then [see the review screen](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/02-reviewer-mobile.png). | Browser/CLI/MCP zero-dependency verifier (`handoff.yaml` BigInt rules + `in-toto v1` receipts) alongside a self-hosted WeChat Pay vs. ERP reconciliation desk. Screens use synthetic data; no payments or accounting entries are made. |
+| [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | [Read the paired-run example](https://github.com/HankGuo/agent-matrix/blob/main/docs/cohort.md). Ask: can a better average still block a release? | Single-binary Go control plane with offline paired OTLP cohort review, zero-LLM container `cron-daemon.sh` fallback, dispatch circuit breaker, A2A Card, and OTel `/metrics`. |
+| [**Open Meetup**](https://github.com/HankGuo/open-meetup) | [Follow a workshop trial](https://github.com/HankGuo/open-meetup/blob/main/docs/trial-lab.md) from a failed step to a retest by the same observer. | Single-binary PocketBase Go + embedded React LAN-first workshop server with SQLite restart recovery, Field Lab, Peer Instruction, optional BYOK clustering (silent offline fallback), and one-click MD/HTML reports. Demo sessions are not customer adoption. |
 
 [Reproduce three earlier engineering exercises](./proof/README.md) from pinned commits using synthetic fixtures. Includes a Video Studio storyboard test; these are historical exercises, not current release checks.
 
@@ -30,8 +30,8 @@ The Android prototypes build on upstream software; see each repository’s attri
 
 ## More Repositories
 
-- [**Video Studio**](https://github.com/HankGuo/video-studio): [plan and hand off a cut from current source](https://github.com/HankGuo/video-studio/blob/main/docs/shot-board.md). The published v0.2.1 installer does not include the storyboard.
-- [**一纸成文 · OnePaper**](https://github.com/HankGuo/yizhi-chengwen): Chinese document formatting and editable DOCX export. The app is proprietary; its separate Skill uses the MIT license.
+- [**Video Studio**](https://github.com/HankGuo/video-studio): [plan and hand off a cut from current source](https://github.com/HankGuo/video-studio/blob/main/docs/shot-board.md) with UI-free `core/diff-engine` incremental render planning, pluggable `VideoProvider` adapters (TokenDance + ComfyUI remote API), and GitHub Actions Electron release CI. The published v0.2.1 installer predates the storyboard.
+- [**一纸成文 · OnePaper**](https://github.com/HankGuo/yizhi-chengwen): Chinese GB/T 9704-2012 editable DOCX typesetting with structured field-lock Red/Black compliance diff blocking and offline audit reports. The app is proprietary (source-visible for audit only); its separate Skill uses the MIT license.
 - [**WorkBuddy Exam Practice**](https://github.com/HankGuo/workbuddy-exam-practice): independent practice for workshops; not an official question bank.
 - [**berich**](https://github.com/HankGuo/berich): a reference map for researching how solo builders find customers and sell. A listing is not evidence of revenue.
 - [**All public repositories**](https://github.com/HankGuo?tab=repositories), including utilities, training material, and archived experiments.
