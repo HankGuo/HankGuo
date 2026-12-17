@@ -6,43 +6,17 @@ I lead software engineering and build systems around real operating constraints:
 
 [Website and contact](https://aichi.food) · [中文](./README.zh-CN.md)
 
-## Three decisions you can verify
-
-**Who changed their vote? How many frames are in a 15-second plan? Would a 60% budget increase clear an agent run?**
-
-[Make a call, reveal the evidence or replay the three project engines →](./proof/README.md)
-
-Synthetic inputs, pinned source. No install needed to work through the cases on GitHub.
-
-## Featured: Open Meetup
-
-See whether a workshop is ready to move on: the host starts a check-in, participants can answer or skip, and the host downloads aggregate results without names or individual answers.
-
-[![Three actual Open Meetup screens: host starts a check-in, a participant selects a response, and the host sees totals and a CSV download.](./assets/flagship/open-meetup-workshop-preview.webp)](https://github.com/HankGuo/open-meetup/blob/release-readiness/2026-12-15/docs/workshop-pilot.md)
-
-Actual local demo with fictional participants (Chinese UI). **Pilot:** one room on a shared LAN; download reports before closing.
-
-[Workshop pilot guide](https://github.com/HankGuo/open-meetup/blob/release-readiness/2026-12-15/docs/workshop-pilot.md) · [Run from source](https://github.com/HankGuo/open-meetup/tree/release-readiness/2026-12-15)
-
 ## Selected Work
 
-### Try the workflow
+**I build tools that help people verify what was delivered: a payment ledger, an agent release, or a workflow taught in a workshop.**
 
-| Project | What to try and what to expect |
-|---|---|
-| [**Open Meetup**](https://github.com/HankGuo/open-meetup) | **Live workshops.** Compare a private first vote with a post-discussion vote without matching individual answers. [Try the two ballots on a LAN](https://github.com/HankGuo/open-meetup/blob/release-readiness/2026-12-15/docs/peer-instruction.md). |
-| [**Video Studio**](https://github.com/HankGuo/video-studio) | **Video production.** Retake one shot without losing the other picks. [Plan a cut locally](https://github.com/HankGuo/video-studio/blob/release-readiness/2026-12-15/docs/shot-board.md); model submissions can cost money. |
-| [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | **Agent operations.** Compare two trace exports for time, tokens and errors. [Run an offline regression check](https://github.com/HankGuo/agent-matrix/blob/release-readiness/2026-12-15/docs/run-diff.md). |
+| Project | 90-second walkthrough | What is verified |
+|---|---|---|
+| [**HandoffProof Desk**](https://github.com/HankGuo/handoffproof) | [Open the operator queue](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/01-operator-queue.png), then [see the review screen](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/02-reviewer-mobile.png). | Reconcile a WeChat Pay bill and an ERP ledger before sign-off. Screens use synthetic data; no payments or accounting entries are made. |
+| [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | [Read the paired-run example](https://github.com/HankGuo/agent-matrix/blob/main/docs/cohort.md). Ask: can a better average still block a release? | An offline, paired comparison for critical tasks. Missing evidence needs review; an improvement elsewhere does not excuse a critical regression. |
+| [**Open Meetup**](https://github.com/HankGuo/open-meetup) | [Follow a workshop trial](https://github.com/HankGuo/open-meetup/blob/main/docs/trial-lab.md) from a failed step to a retest by the same observer. | A host, maker, and observer can check one workflow in a trusted LAN pilot. Demo sessions are not customer adoption. |
 
-<table>
-<tr>
-<td><img src="./assets/flagship/open-meetup.png" width="220" alt="Open Meetup showing workshop submissions on a shared screen" /></td>
-<td><img src="./assets/flagship/video-studio.png" width="220" alt="Video Studio showing generation tasks and controls" /></td>
-<td><img src="./assets/flagship/agent-matrix.png" width="220" alt="Agent Matrix showing agent status and tasks" /></td>
-</tr>
-</table>
-
-[Screenshot notes](./assets/flagship/README.md): the Open Meetup and Agent Matrix screens use demo data, not customer sessions.
+[Reproduce three earlier engineering exercises](./proof/README.md) from pinned commits using synthetic fixtures. Includes a Video Studio storyboard test; these are historical exercises, not current release checks.
 
 ### On-device prototypes
 
@@ -56,6 +30,7 @@ The Android prototypes build on upstream software; see each repository’s attri
 
 ## More Repositories
 
+- [**Video Studio**](https://github.com/HankGuo/video-studio): [plan and hand off a cut from current source](https://github.com/HankGuo/video-studio/blob/main/docs/shot-board.md). The published v0.2.1 installer does not include the storyboard.
 - [**一纸成文 · OnePaper**](https://github.com/HankGuo/yizhi-chengwen): Chinese document formatting and editable DOCX export. The app is proprietary; its separate Skill uses the MIT license.
 - [**WorkBuddy Exam Practice**](https://github.com/HankGuo/workbuddy-exam-practice): independent practice for workshops; not an official question bank.
 - [**berich**](https://github.com/HankGuo/berich): a reference map for researching how solo builders find customers and sell. A listing is not evidence of revenue.

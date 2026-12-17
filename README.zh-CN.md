@@ -6,43 +6,17 @@
 
 [个人网站与联系](https://aichi.food) · [English](./README.md)
 
-## 可以当场验的三个判断
-
-**讨论后，能查出谁改了票？15 秒分镜能交出多少帧？开销增加不到 60%，Agent 就能过关？**
-
-[先猜，再展开答案，或在本地复跑三个项目的代码 →](./proof/README.zh-CN.md)
-
-示例用模拟数据，固定源码版本，直接在 GitHub 阅读不需要安装。
-
-## 重点项目：Open Meetup
-
-工作坊要不要进入下一步？主持人发起进度检查，学员可以答、也可以跳过；主持人只看汇总，导出的 CSV 不含姓名或个人答案。
-
-[![Open Meetup 三张实际运行界面：主持人发起进度检查、学员选择答复、主持人查看汇总并下载 CSV。](./assets/flagship/open-meetup-workshop-preview.webp)](https://github.com/HankGuo/open-meetup/blob/release-readiness/2026-12-15/docs/workshop-pilot.md)
-
-实际在本地运行，使用虚构参与者。**试点范围：**同一局域网、单房间，关房前下载报表。
-
-[工作坊试点指南](https://github.com/HankGuo/open-meetup/blob/release-readiness/2026-12-15/docs/workshop-pilot.md) · [从源码运行](https://github.com/HankGuo/open-meetup/tree/release-readiness/2026-12-15)
-
 ## 代表项目
 
-### 先试三个工作流
+**我做的是让交付结果有人能验、有问题能退回、改完能重测的工具。**
 
-| 项目 | 可以试什么，有什么边界 |
-|---|---|
-| [**Open Meetup**](https://github.com/HankGuo/open-meetup) | **线下工作坊。** 先独立投票，讨论后再投，只看整体变化，不追踪个人答案。[在局域网试一次](https://github.com/HankGuo/open-meetup/blob/release-readiness/2026-12-15/docs/peer-instruction.md)。 |
-| [**Video Studio**](https://github.com/HankGuo/video-studio) | **视频制作。** 只重拍一镜，其他选片不变。[本地规划分镜和剪辑交接](https://github.com/HankGuo/video-studio/blob/release-readiness/2026-12-15/docs/shot-board.md)；提交模型生成可能计费。 |
-| [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | **Agent 运维。** 拿两份运行记录复核耗时、Token 和错误变化。[离线复跑示例](https://github.com/HankGuo/agent-matrix/blob/release-readiness/2026-12-15/docs/run-diff.md)。 |
+| 项目 | 90 秒可以看什么 | 验什么 |
+|---|---|---|
+| [**HandoffProof Desk · 收支稽核台**](https://github.com/HankGuo/handoffproof) | 先看[经办差异队列](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/01-operator-queue.png)，再看[复核界面](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/02-reviewer-mobile.png)。 | 交账前核对微信支付账单和 ERP 台账。截图用模拟数据，不自动付款或记账。 |
+| [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | [看一次配对评测](https://github.com/HankGuo/agent-matrix/blob/main/docs/cohort.md)：平均分涨了，为什么还是不该发版？ | 离线比较同一批任务；缺证据要复核，关键任务退步不能被平均值盖过去。 |
+| [**Open Meetup**](https://github.com/HankGuo/open-meetup) | [看一次现场试用](https://github.com/HankGuo/open-meetup/blob/main/docs/trial-lab.md)：观察员指出哪步卡住，修好后由同一人重测。 | 在可信局域网内串起主持人、作者和观察员。工作坊演示不是客户使用记录。 |
 
-<table>
-<tr>
-<td><img src="./assets/flagship/open-meetup.png" width="220" alt="Open Meetup 在大屏展示工作坊提交记录" /></td>
-<td><img src="./assets/flagship/video-studio.png" width="220" alt="Video Studio 的生成任务和操作界面" /></td>
-<td><img src="./assets/flagship/agent-matrix.png" width="220" alt="Agent Matrix 的在线状态和任务看板" /></td>
-</tr>
-</table>
-
-[截图说明](./assets/flagship/README.md)：Open Meetup 和 Agent Matrix 用的是演示数据，不是客户现场。
+[复跑三道历史工程题](./proof/README.zh-CN.md)。用固定源码和模拟数据，包含 Video Studio 分镜；不代表当前版本的发布验收。
 
 ### 三个端侧原型
 
@@ -56,6 +30,7 @@
 
 ## 更多仓库
 
+- [**Video Studio**](https://github.com/HankGuo/video-studio)：[从当前源码使用分镜和剪辑交接](https://github.com/HankGuo/video-studio/blob/main/docs/shot-board.md)。已发布的 v0.2.1 安装包不包含分镜台。
 - [**一纸成文**](https://github.com/HankGuo/yizhi-chengwen)：中文公文排版，导出可编辑 DOCX。应用保留版权，独立 Skill 使用 MIT 许可。
 - [**WorkBuddy Exam Practice**](https://github.com/HankGuo/workbuddy-exam-practice)：工作坊独立练习工具，不是官方题库。
 - [**berich**](https://github.com/HankGuo/berich)：给独立开发者做获客和变现研究的案例地图。收录不等于有收入。

@@ -33,9 +33,11 @@ const FILES = [
   ['README.zh-CN.md', '代表项目', '更多仓库'],
 ];
 const FLAGSHIP = [
-  'open-meetup', 'video-studio', 'agent-matrix',
+  'handoffproof', 'agent-matrix', 'open-meetup',
   'closing-guard', 'FieldSpark-Agent', 'chempair-agent',
 ];
+
+const INVENTORY = [...FLAGSHIP, 'video-studio'];
 
 const GOVERNANCE = ['SECURITY.md', 'CONTRIBUTING.md', 'CODE_OF_CONDUCT.md'];
 
@@ -96,6 +98,7 @@ async function listFiles(repo) {
 //   app/src/test/java/...Test.kt    (android)
 const TEST_PATTERNS = [
   /(^|\/)test_[^/]*\.py$/,
+  /(^|\/)test_[^/]*\.m?js$/,
   /(^|\/)[^/]*_test\.go$/,
   /(^|\/)[^/]*\.test\.[jt]sx?$/,
   /(^|\/)[^/]*\.spec\.[jt]sx?$/,
@@ -107,10 +110,12 @@ const TEST_PATTERNS = [
 
 const isTestFile = (p) => TEST_PATTERNS.some((re) => re.test(p));
 
+const trees = new Map();
 if (live || checkoutRoot) {
-  for (const repo of FLAGSHIP) {
+  for (const repo of INVENTORY) {
     const files = await listFiles(repo);
     if (!files) continue;
+    trees.set(repo, new Set(files));
 
     const hasWorkflow = files.some((p) => /^\.github\/workflows\/.+\.ya?ml$/.test(p));
     if (!hasWorkflow) problems.push(`${repo}: no GitHub Actions workflow found`);
@@ -127,6 +132,19 @@ if (live || checkoutRoot) {
 
 for (const [file, heading, nextHeading] of FILES) {
   const text = readFileSync(resolve(ROOT, file), 'utf8');
+  for (const [, repo, kind, ref, path = ''] of text.matchAll(
+    /https:\/\/github\.com\/HankGuo\/([\w.-]+)\/(blob|tree)\/([\w.-]+)(?:\/([^\s)#]+))?/g,
+  )) {
+    if (ref !== BRANCH) {
+      problems.push(`${file}: ${repo} uses ${ref}; profile links must use ${BRANCH}`);
+      continue;
+    }
+    const files = trees.get(repo);
+    if (files && path) {
+      const exists = kind === 'blob' ? files.has(path) : [...files].some((f) => f.startsWith(path + '/'));
+      if (!exists) problems.push(`${file}: ${repo}/${path} not found on ${BRANCH}`);
+    }
+  }
   const first = text.indexOf(`\n## ${heading}\n`);
   const last = text.indexOf(`\n## ${nextHeading}\n`);
   if (first < 0 || last <= first) {

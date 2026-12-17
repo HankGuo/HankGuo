@@ -31,3 +31,26 @@ jobs:
         run: node scripts/check-flagship.mjs --live
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  walkthrough:
+    name: Bilingual profile walkthrough
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+      - name: Test evidence disclosures and fixture rules
+        run: node --test proof/test.mjs
+      - name: Install local browser test dependencies
+        run: |
+          npm install --prefix "$RUNNER_TEMP/profile-browser" --ignore-scripts playwright@1.57.0 marked@16.3.0
+          "$RUNNER_TEMP/profile-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Verify both languages on mobile and desktop
+        run: |
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/profile-browser/node_modules/playwright"
+          export MARKED_MODULE="$RUNNER_TEMP/profile-browser/node_modules/marked/lib/marked.esm.js"
+          node proof/browser.mjs
