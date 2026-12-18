@@ -12,9 +12,9 @@
 
 | 项目 | 90 秒可以看什么 | 验什么 |
 |---|---|---|
-| [**HandoffProof · 交付验收与稽核台**](https://github.com/HankGuo/handoffproof) | 先看[经办差异队列](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/01-operator-queue.png)，再看[复核界面](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/02-reviewer-mobile.png)。 | 零依赖浏览器/CLI/MCP 通用核验（`handoff.yaml` 定点 `BigInt` 规则 + 标准 `in-toto v1` 回执）+ 自托管微信支付/ERP 交易稽核台。截图用模拟数据，不自动付款或记账。 |
-| [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | [看一次配对评测](https://github.com/HankGuo/agent-matrix/blob/main/docs/cohort.md)：平均分涨了，为什么还是不该发版？ | Go 单二进制控制面：离线 OTLP 配对验收、零 LLM 容器 `cron-daemon.sh` 守护、派发频控熔断、A2A Card 与 OTel `/metrics`。 |
-| [**Open Meetup**](https://github.com/HankGuo/open-meetup) | [看一次现场试用](https://github.com/HankGuo/open-meetup/blob/main/docs/trial-lab.md)：观察员指出哪步卡住，修好后由同一人重测。 | PocketBase Go 单二进制 + 内嵌 React 的 LAN-first 线下工作坊服务：SQLite 断电恢复、验收工坊、同题再投、可选 BYOK 聚类（无网静默降级）与一键 MD/HTML 共创报告。演示不等于客户采用记录。 |
+| [**HandoffProof · 交付验收与稽核台**](https://github.com/HankGuo/handoffproof) | 先看[经办差异队列](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/01-operator-queue.png)，再看[复核界面](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/02-reviewer-mobile.png)。 | 浏览器/CLI/MCP 验收加微信交易稽核台。整数分精确比对、复核版本绑定、日结回执可离线验算；不代替银行对账、记账或财务审计。 |
+| [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | [看一次配对评测](https://github.com/HankGuo/agent-matrix/blob/main/docs/cohort.md)：平均分涨了，为什么还是不该发版？ | 离线 Agent 发布门禁：锁定用例及评测证据，分开通过、退化和证据不足。注册和派单仍是可选用途。 |
+| [**Open Meetup**](https://github.com/HankGuo/open-meetup) | [看一次现场试用](https://github.com/HankGuo/open-meetup/blob/main/docs/trial-lab.md)：观察员指出哪步卡住，修好后由同一人重测。 | 单二进制局域网工作坊：先确认落盘再回成功，支持同伴试做、复验与讲师导出。实测链路不等于客户采用。 |
 
 [复跑三道历史工程题](./proof/README.zh-CN.md)。用固定源码和模拟数据，包含 Video Studio 分镜；不代表当前版本的发布验收。
 
@@ -30,8 +30,8 @@
 
 ## 更多仓库
 
-- [**Video Studio**](https://github.com/HankGuo/video-studio)：[从当前源码使用分镜与剪辑交接](https://github.com/HankGuo/video-studio/blob/main/docs/shot-board.md)，内置无 UI 增量渲染引擎 `core/diff-engine`、可插拔 `VideoProvider`（TokenDance + ComfyUI 远端适配）与 GitHub Actions 三端打包 CI。已发布的 v0.2.1 安装包早于分镜台。
-- [**一纸成文**](https://github.com/HankGuo/yizhi-chengwen)：GB/T 9704-2012 可编辑 DOCX 公文排版，内置结构化字段锁红黑对照 Diff 阻断与离线合规审查留痕单。应用为商业专有软件（公开源码仅供安全自查），独立 Skill 使用 MIT 许可。
+- [**Video Studio**](https://github.com/HankGuo/video-studio)：本地分镜版本、订单异常核对和 FFmpeg 交付。[查看订单凭据与边界](https://github.com/HankGuo/video-studio/blob/main/docs/job-receipt.md)。测试网关不等于真实扣费核验，安装包版本与主分支分开说明。
+- [**一纸成文**](https://github.com/HankGuo/yizhi-chengwen)：离线 DOCX 排版、带来源校验的批量补发、明确区分未审和审查通过；AI 拟稿可选。应用商业专有、公开源码供查看，独立 Skill 为 MIT。
 - [**WorkBuddy Exam Practice**](https://github.com/HankGuo/workbuddy-exam-practice)：工作坊独立练习工具，不是官方题库。
 - [**berich**](https://github.com/HankGuo/berich)：给独立开发者做获客和变现研究的案例地图。收录不等于有收入。
 - [**全部公开仓库**](https://github.com/HankGuo?tab=repositories)，包括工具、课件和归档实验。
