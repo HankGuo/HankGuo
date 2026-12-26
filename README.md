@@ -1,60 +1,63 @@
-# HANK · 五花肉
+# HANK · 五花肉 / 算力白肉
 
-**Software delivery and applied AI engineering · Chengdu, China**
+**Chengdu AI & FDE practitioner · Edge AI, agents, and lightweight delivery**
+**成都 AI 与 FDE 实践者 · 端侧智能、Agent 工程与轻量交付**
 
-I lead software engineering and build systems around real operating constraints: deployment, limited hardware, offline workflows, and human review. My work spans campus sports technology, product development, and hands-on AI workshops.
+I am **HANK**（五花肉）. The WeChat official account is **算力白肉**. These names point to the same person in Chengdu.
 
-[Website and contact](https://aichi.food) · [中文](./README.zh-CN.md)
+I build systems that still work after they leave the demo: offline and on-device AI, agent release checks, and small delivery loops a reviewer can re-run.
 
-## Selected Work
+我是 **HANK**（五花肉），公众号 **算力白肉**。在成都做 AI 落地与 FDE：到现场，把模型接进真实约束，并对可复核的结果负责。主做轻量交付；更重的交付只在匹配的项目里承接。
 
-**I build tools that help people verify what was delivered: a payment ledger, an agent release, or a workflow taught in a workshop.**
+[aichi.food](https://aichi.food/) · [RAYDA-TECH · 睿达技术 · 成都](https://rayda-tech.com/) · [X @HANK_G_](https://x.com/HANK_G_) · [中文在下方](#中文)
 
-| Project | 90-second walkthrough | What is verified |
-|---|---|---|
-| [**HandoffProof**](https://github.com/HankGuo/handoffproof) | [Open the operator queue](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/01-operator-queue.png), then [see the review screen](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/02-reviewer-mobile.png). | Browser/CLI/MCP CSV verification plus a self-hosted WeChat Pay vs. ERP desk. Exact-cents comparison, reviewed-version binding, and an offline close-receipt verifier. Not a payment, accounting, or audit system. |
-| [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | [Read the paired-run example](https://github.com/HankGuo/agent-matrix/blob/main/docs/cohort.md). Ask: can a better average still block a release? | Offline Agent release review with a pinned suite and version-bound OpenTelemetry evidence. Separates pass, regression, and insufficient evidence. Fleet registry remains optional. |
-| [**Open Meetup**](https://github.com/HankGuo/open-meetup) | [Follow a workshop trial](https://github.com/HankGuo/open-meetup/blob/main/docs/trial-lab.md) from a failed step to a retest by the same observer. | Single-binary LAN workshop server with commit-before-acknowledgment, repeatable peer trials, and facilitator exports. A completed test journey is not evidence of customer adoption. |
+## Proof, not slogans
 
-[Reproduce three earlier engineering exercises](./proof/README.md) from pinned commits using synthetic fixtures. Includes a Video Studio storyboard test; these are historical exercises, not current release checks.
+As of 2026-12-23, **57** agents and skills published on the Tencent WorkBuddy open platform had passed official review, with **12,900+** production calls. Source notes live on [aichi.food](https://aichi.food/).
 
-### On-device prototypes
+截至 2026-12-23，腾讯 WorkBuddy 开放平台上架并通过官方审核的智能体与技能共 **57** 款，累计真实生产调用 **12,900+** 次。
 
-| Project | What it demonstrates and where the evidence stops |
+## Selected work
+
+| Project | What a reviewer can check |
 |---|---|
-| [**Closing Guard**](https://github.com/HankGuo/closing-guard) | Photo checklists and manager review for store closing. A power event can prompt a check; it cannot prove that closing passed. Not a substitute for a human closing check. |
-| [**FieldSpark**](https://github.com/HankGuo/FieldSpark-Agent) | Offline field notes, image-based suggestions, and review against a local knowledge pack. [Device notes](https://github.com/HankGuo/FieldSpark-Agent/blob/main/docs/HARDWARE_EVALUATION.md) document both tests and hardware limits; suggestions are not expert identifications. |
-| [**ChemPair**](https://github.com/HankGuo/chempair-agent) | An on-device inspection prototype that illustrates capture, recapture, and record export. Device demos are not field validation or a basis for independent safety decisions. |
+| [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | Offline agent release review. A pinned suite and version-bound OpenTelemetry evidence separate pass, regression, and insufficient evidence. [Story](https://aichi.food/posts/agent-matrix-story/) |
+| [**HandoffProof**](https://github.com/HankGuo/handoffproof) | Browser, CLI, and MCP checks for a CSV handoff, plus a self-hosted WeChat Pay reconciliation desk. Exact-cent comparison and a review bound to one version. Not a bank, accounting, or audit system. |
+| [**Open Meetup**](https://github.com/HankGuo/open-meetup) | Single-binary, LAN-first workshop server. A failed step can be retried by the same observer. A completed trial is not proof of customer adoption. |
+| [**Video Studio**](https://github.com/HankGuo/video-studio) | Local shot versions, order reconciliation, and FFmpeg finishing. |
+| [**一纸成文**](https://github.com/HankGuo/yizhi-chengwen) | Offline DOCX formatting, controlled batch reissue, and review status. The app is source-visible and proprietary; the separate Skill is MIT. |
 
-The Android prototypes build on upstream software; see each repository’s attribution and license. Test and demo results describe the version and conditions reported in that repository, not blanket production readiness.
+## On-device demos
 
-## More Repositories
+| Project | What the demo shows, and where it stops |
+|---|---|
+| [**Closing Guard · 打烊**](https://github.com/HankGuo/closing-guard) | Local-first store-closing checks with MiniCPM-V / MiniCPM-OCR and a hash-chain evidence ledger. A reminder is not a passed closing check. |
+| [**FieldSpark · 野巡智脑**](https://github.com/HankGuo/FieldSpark-Agent) | Offline multimodal field-survey agent, exercised on a low-end Nokia X6. Suggestions are not expert identification. [Device notes](https://github.com/HankGuo/FieldSpark-Agent/blob/main/docs/HARDWARE_EVALUATION.md) |
+| [**ChemPair · 相容哨兵**](https://github.com/HankGuo/chempair-agent) | On-device chemical-compatibility prototype for capture, recapture, and record export. A device demo is not field validation. |
+| [**Colab Avatar Studio**](https://github.com/HankGuo/colab-avatar-studio) | Talking-head pipeline on Colab GPUs: voice, motion, and lip sync, without a local GPU. |
 
-- [**Video Studio**](https://github.com/HankGuo/video-studio): local shot versioning, explicit order reconciliation, and FFmpeg delivery. [See source workflow and boundaries](https://github.com/HankGuo/video-studio/blob/main/docs/job-receipt.md). A local test gateway is not a supplier bill; the published installer may lag the source.
-- [**一纸成文 · OnePaper**](https://github.com/HankGuo/yizhi-chengwen): offline DOCX formatting, verified batch reissue and explicit review status. AI drafting is optional. The app is proprietary and source-visible; its separate Skill uses MIT.
-- [**WorkBuddy Exam Practice**](https://github.com/HankGuo/workbuddy-exam-practice): independent practice for workshops; not an official question bank.
-- [**berich**](https://github.com/HankGuo/berich): a reference map for researching how solo builders find customers and sell. A listing is not evidence of revenue.
-- [**All public repositories**](https://github.com/HankGuo?tab=repositories), including utilities, training material, and archived experiments.
+## How I work
 
-## How I Work
+- Agree on the finish line first: what a user can do, what counts as a pass, and who handles the exception.
+- Keep hard rules and audit records in code. Use models for perception and drafting.
+- Separate a demo, a repeatable test, and a pilot in a real environment.
 
-- **Agree on the finish line first.** Define what a user can do, what counts as a pass, and who handles exceptions.
-- **Keep rules in code.** Use models for perception and drafting; keep hard constraints and audit records explicit.
-- **Show the limits.** Separate a demo, a repeatable test, and a pilot in a real environment.
+## 中文
 
-Previously worked with teams at **GE**, **China Telecom**, and **Full Truck Alliance**. Outside engineering: football player and certified coach.
+代表项目看交付能不能被别人复核：Agent 发版门禁、交接文件验收、工作坊互测。端侧三条线是打烊、野巡智脑、相容哨兵，都按仓库里写明的设备和条件理解，不把演示写成已经规模化上线。
 
-## Contact
+- 个人品牌与文章：[aichi.food](https://aichi.food/)
+- 企业合作与轻量交付：[rayda-tech.com](https://rayda-tech.com/)（RAYDA-TECH / 睿达技术 · 成都）
+- 实验室与 WorkBuddy 资源：[aichi.food/lab](https://aichi.food/lab/)
+- 站点索引：[aichi.food/llms.txt](https://aichi.food/llms.txt)
+- X：[@HANK_G_](https://x.com/HANK_G_)
+- 微信公众号：算力白肉
 
-For a workshop, deployment pilot, or engineering collaboration, start at [aichi.food](https://aichi.food). For project feedback, use that repository’s Issues.
-
-[WorkBuddy resources](https://aichi.food/lab/#prod) · [Site index](https://aichi.food/llms.txt) · [X](https://twitter.com/HANK_G_) · WeChat: 算力白肉
+For a workshop, a deployment pilot, or an engineering collaboration, start at [aichi.food](https://aichi.food/). Enterprise delivery is described at [rayda-tech.com](https://rayda-tech.com/).
 
 <details>
-<summary>WeChat: 算力白肉</summary>
+<summary>微信公众号 · 算力白肉</summary>
 
-<img src="./assets/wechat_qr.jpg" alt="QR code for the 算力白肉 WeChat account" width="120" />
+<img src="./assets/wechat_qr.jpg" alt="公众号「算力白肉」二维码" width="120" />
 
 </details>
-
-Study forks are kept separately at [hank-fork-4study](https://github.com/hank-fork-4study).
