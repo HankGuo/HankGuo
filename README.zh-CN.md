@@ -16,7 +16,7 @@
 
 | 项目 | 90 秒可以看什么 | 验什么 |
 |---|---|---|
-| [**HandoffProof · 交付验收与稽核台**](https://github.com/HankGuo/handoffproof) | 先看[经办差异队列](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/01-operator-queue.png)，再看[复核界面](https://github.com/HankGuo/handoffproof/blob/main/desk/screenshots/02-reviewer-mobile.png)。 | 浏览器/CLI/MCP 验收加微信交易稽核台。整数分精确比对、复核版本绑定、日结回执可离线验算；不代替银行对账、记账或财务审计。 |
+| [**HandoffProof · 交付验收与稽核台**](https://github.com/HankGuo/handoffproof) | 先看[经办差异队列](https://github.com/HankGuo/handoffproof/blob/main/examples/desk/screenshots/01-operator-queue.png)，再看[复核界面](https://github.com/HankGuo/handoffproof/blob/main/examples/desk/screenshots/02-reviewer-mobile.png)。 | 浏览器/CLI/MCP 验收加微信交易稽核台。整数分精确比对、复核版本绑定、日结回执可离线验算；不代替银行对账、记账或财务审计。 |
 | [**Agent Matrix**](https://github.com/HankGuo/agent-matrix) | [看一次配对评测](https://github.com/HankGuo/agent-matrix/blob/main/docs/cohort.md)：平均分涨了，为什么还是不该发版？[项目说明](https://aichi.food/posts/agent-matrix-story/) | 离线 Agent 发布门禁：锁定用例及评测证据，分开通过、退化和证据不足。注册和派单仍是可选用途。 |
 | [**Open Meetup**](https://github.com/HankGuo/open-meetup) | [看一次现场试用](https://github.com/HankGuo/open-meetup/blob/main/docs/trial-lab.md)：观察员指出哪步卡住，修好后由同一人重测。 | 单二进制局域网工作坊：先确认落盘再回成功，支持同伴试做、复验与讲师导出。实测链路不等于客户采用。 |
 
